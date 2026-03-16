@@ -2,6 +2,13 @@
 
 **Play The Crusher here**: [The Crusher (Survival Obby) - Roblox](https://www.roblox.com/games/191068294/The-Crusher-Survival-Obby#!/about)
 
+---
+layout: default
+title: Christmas Update
+nav_order: 1
+has_children: true
+---
+
 [details="Christmas Update"]
 
 # Christmas Update 2024 (*December 14th, 2024*)
