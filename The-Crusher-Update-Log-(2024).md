@@ -2,18 +2,15 @@
 
 **Play The Crusher here**: [The Crusher (Survival Obby) - Roblox](https://www.roblox.com/games/191068294/The-Crusher-Survival-Obby#!/about)
 
----
-layout: default
-title: Christmas Update
-nav_order: 1
-has_children: true
----
+<details>
 
-[details="Christmas Update"]
+<summary>Christmas Update</summary>
 
 # Christmas Update 2024 (*December 14th, 2024*)
 
-[details="New Maps / Map Changes"]
+<details>
+
+<summary>New Maps / Map Changes</summary>
 
 ## New Maps
 
@@ -38,9 +35,11 @@ has_children: true
 * **Steampunk Volcano**: ⭐⭐⭐⭐ - (*By AngeryCL & Perfectuary*)
 * **Underground Quarry**: ⭐⭐⭐⭐ - (*By TenBlocke*)
 
-[/details]
+</details>
 
-[details="New Items / Item Changes"]
+<details>
+
+<summary>New Items / Item Changes</summary>
 
 ## New Items
 
@@ -106,9 +105,11 @@ Titles:
 * **Flurry Tree** (*Effect*) (*by abrahamabugri*) (*Replaced with the Snowy Burst effect*)
 * **North Star** (*Effect*) (*by abrahamabugri*) (*Replaced with the Christmas Star effect*)
 
-[/details]
+</details>
 
-[details="New Features / Bug Fixes + Changes"]
+<details>
+
+<summary>New Features / Bug Fixes + Changes</summary>
 
 ## Major Features / Changes
 
@@ -134,9 +135,9 @@ Titles:
 * Fixed a bug where trading all owned copies of an equipped death would not be unequipped after trading
 * Lobby changed to Christmas theme for a limited time
 
-[/details]
+</details>
 
-[/details]
+</details>
 
 ---
 
@@ -158,7 +159,7 @@ Titles:
 
 * **Spooky Night**: ⭐⭐⭐⭐ - (*By @Huongphan*)
 
-[/details]
+</details>
 
 [details="New Features / Bug Fixes + Changes"]
 
@@ -173,9 +174,9 @@ Titles:
 * Fixed a bug where redeeming a code for a shop death would not show the "Add to Shuffle" or "Remove from Shuffle" button
 * Fixed a bug where the "Choose Later" button did not darken upon being hovered over in the choose map UI
 
-[/details]
+</details>
 
-[/details]
+</details>
 
 ---
 
@@ -206,7 +207,7 @@ Titles:
 
 * **Escape The Evil Crusher!** → **Escape the Evil Crusher!**
 
-[/details]
+</details>
 
 [details="New Items / Item Changes"]
 
@@ -251,7 +252,7 @@ Effects:
 * **Enlightened** (*Effect*) (*by abrahamabugri*) (*Replaced with the Flower Ring effect*)
 * **Zee's Cotton Candy** (*Gear*) (*by ChampionBuilder*) (*Replaced with the Top Secret Briefcase gear*)
 
-[/details]
+</details>
 
 [details="New Features / Bug Fixes + Changes"]
 
@@ -270,6 +271,6 @@ Effects:
 * Fixed some small issues where more advanced titles didn't look exactly like they were supposed to when selected in the shop / stuff UI
 * Improved the Pop and Ghost deaths to match Epic Minigames
 
-[/details]
+</details>
 
-[/details]
+</details>
