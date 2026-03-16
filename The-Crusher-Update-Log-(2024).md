@@ -14,26 +14,26 @@
 
 ## New Maps
 
-* **Christmas Trial**: ⭐ - (*By KielHGT*) (*Day 14*)
-* **Biome-Shifting Nexus**: ⭐⭐ - (*By Solar_Sxstem*) (*Day 15*)
-* **Cavernous Icebound**: ⭐⭐ - (*By garrettgamess0*) (*Day 16*)
-* **Eastern Disaster**: ⭐⭐ - (*By CursedBurning*) (*Day 17*)
-* **A Winter Wish**: ⭐ - (*By l_snh*) (*Day 18*)
-* **Spectrum Space**: ⭐⭐⭐⭐ - (*By Huongphan*) (*Day 19*)
-* **Crystal Blues**: ⭐⭐⭐ - (*By Solar_Sxstem*) (*Day 20*)
-* **Kinetic Factory**: ⭐⭐⭐⭐ - (*By Gearwxrkz*) (*Day 21*)
-* **Sakura Gake**: ⭐⭐⭐ - (*By KielHGT*) (*Day 22*)
-* **Elevator Problems**: ⭐ - (*By DueTheManOut*) (*Day 23*)
-* **Frostwood Depths**: ⭐⭐ - (*By CursedBurning & Cironical*) (*Day 24*)
-* **Visiting Santa**: ⭐⭐ - (*By AlvinFireplaysroblox*) (*Day 25*)
+* **Christmas Trial**: ⭐ - (*By [KielHGT](https://www.roblox.com/users/639186593/profile)*) (*Day 14*)
+* **Biome-Shifting Nexus**: ⭐⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*) (*Day 15*)
+* **Cavernous Icebound**: ⭐⭐ - (*By [garrettgamess0](https://www.roblox.com/users/881955736/profile)*) (*Day 16*)
+* **Eastern Disaster**: ⭐⭐ - (*By [CursedBurning](https://www.roblox.com/users/509855686/profile)*) (*Day 17*)
+* **A Winter Wish**: ⭐ - (*By [l_snh](https://www.roblox.com/users/4603162866/profile)*) (*Day 18*)
+* **Spectrum Space**: ⭐⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*) (*Day 19*)
+* **Crystal Blues**: ⭐⭐⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*) (*Day 20*)
+* **Kinetic Factory**: ⭐⭐⭐⭐ - (*By [Gearwxrkz](https://www.roblox.com/users/86151708/profile)*) (*Day 21*)
+* **Sakura Gake**: ⭐⭐⭐ - (*By [KielHGT](https://www.roblox.com/users/639186593/profile)*) (*Day 22*)
+* **Elevator Problems**: ⭐ - (*By [DueTheManOut](https://www.roblox.com/users/1406405053/profile)*) (*Day 23*)
+* **Frostwood Depths**: ⭐⭐ - (*By [CursedBurning](https://www.roblox.com/users/509855686/profile) & [Cironical](https://www.roblox.com/users/67850118/profile)*) (*Day 24*)
+* **Visiting Santa**: ⭐⭐ - (*By [AlvinFireplaysroblox](https://www.roblox.com/users/146112522/profile)*) (*Day 25*)
 
 ## Removed Maps
 
-* **Ancropolis**: ⭐⭐⭐⭐ - (*By dieedinside & AlvinFireplaysroblox*)
-* **Eclipsing Sands**: ⭐⭐⭐ - (*By Eff3rvescent & najimandroid*)
-* **Mysterious Fairyland**: ⭐⭐⭐⭐ - (*By CarlShoot123*)
-* **Steampunk Volcano**: ⭐⭐⭐⭐ - (*By AngeryCL & Perfectuary*)
-* **Underground Quarry**: ⭐⭐⭐⭐ - (*By TenBlocke*)
+* **Ancropolis**: ⭐⭐⭐⭐ - (*By [dieedinside](https://www.roblox.com/users/524683478/profile) & [AlvinFireplaysroblox](https://www.roblox.com/users/146112522/profile)*)
+* **Eclipsing Sands**: ⭐⭐⭐ - (*By [Eff3rvescent](https://www.roblox.com/users/98553727/profile) & [najimandroid](https://www.roblox.com/users/163840271/profile)*)
+* **Mysterious Fairyland**: ⭐⭐⭐⭐ - (*By [CarlShoot123](https://www.roblox.com/users/1053448978/profile)*)
+* **Steampunk Volcano**: ⭐⭐⭐⭐ - (*By [AngeryCL](https://www.roblox.com/users/101848196/profile) & [Perfectuary](https://www.roblox.com/users/290894819/profile)*)
+* **Underground Quarry**: ⭐⭐⭐⭐ - (*By [TenBlocke](https://www.roblox.com/users/1606382744/profile)*)
 
 </details>
 
@@ -47,8 +47,8 @@
 
 * **Day 15: Snow Trail** (*Effect*)
 * **Day 18: Snowflake** (*Title*)
-* **Day 21: Noob Hot Chocolate** (*Gear*) (*by Linkinthegamer*)
-* **Day 23: Gingerbread** (*Title*) (*by cooldudemaximus22*)
+* **Day 21: Noob Hot Chocolate** (*Gear*) (*by [Linkinthegamer](https://www.roblox.com/users/792651524/profile)*)
+* **Day 23: Gingerbread** (*Title*) (*by [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
 
 ### Christmas Crate Items
 
@@ -60,10 +60,10 @@ Gears:
 * **Staff of Neverending Frost**
 
 Effects:
-* **Cosmic Trail** (*by MagicalAnteater*)
+* **Cosmic Trail** (*by [MagicalAnteater](https://www.roblox.com/users/670156484/profile)*)
 * **Festive Framework**
 * **Festive Lights Trail**
-* **Ice Shards** (*by MagicalAnteater*)
+* **Ice Shards** (*by [MagicalAnteater](https://www.roblox.com/users/670156484/profile)*)
 
 Deaths:
 * **Sleigh of Prey**
@@ -80,11 +80,11 @@ Titles:
 * **Christmas Tree Lights** (*Gear*) (*5 Baubles*)
 * **Sprinkling Snowflakes** (*Effect*) (*10 Baubles*)
 * **Jack Frost** (*Gear*) (*20 Baubles*)
-* **Merry** (*Title*) (*30 Baubles*) (*by cooldudemaximus22*)
-* **Snowy Burst** (*Effect*) (*45 Baubles*) (*by Linkinthegamer*)
-* **Peppermint** (*Title*) (*65 Baubles*) (*by cooldudemaximus22*)
+* **Merry** (*Title*) (*30 Baubles*) (*by [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
+* **Snowy Burst** (*Effect*) (*45 Baubles*) (*by [Linkinthegamer](https://www.roblox.com/users/792651524/profile)*)
+* **Peppermint** (*Title*) (*65 Baubles*) (*by [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
 * **Christmas Tree Launcher** (*Gear*) (*75 Baubles*)
-* **Christmas Star** (*Effect*) (*90 Baubles*) (*by Linkinthegamer*)
+* **Christmas Star** (*Effect*) (*90 Baubles*) (*by [Linkinthegamer](https://www.roblox.com/users/792651524/profile)*)
 * **Avalanche** (*Death*) (*120 Baubles*)
 * **Bauble Master** (*Effect*) (*500 Baubles*)
 * **Baubillionaire** (*Title*) (*1000 Baubles*)
@@ -102,8 +102,8 @@ Titles:
 
 ### Removed Items
 
-* **Flurry Tree** (*Effect*) (*by abrahamabugri*) (*Replaced with the Snowy Burst effect*)
-* **North Star** (*Effect*) (*by abrahamabugri*) (*Replaced with the Christmas Star effect*)
+* **Flurry Tree** (*Effect*) (*by [abrahamabugri](https://www.roblox.com/users/604060894/profile)*) (*Replaced with the Snowy Burst effect*)
+* **North Star** (*Effect*) (*by [abrahamabugri](https://www.roblox.com/users/604060894/profile)*) (*Replaced with the Christmas Star effect*)
 
 </details>
 
@@ -141,27 +141,33 @@ Titles:
 
 ---
 
-[details="December 1st Update"]
+<details>
+
+<summary>December 1st Update</summary>
 
 # December 1st Update (*December 1st, 2024*)
 
-[details="New Maps / Map Changes"]
+<details>
+
+<summary>New Maps / Map Changes</summary>
 
 ## New Maps
 
-* **Astral Forest**: ⭐⭐ - (*By Huongphan*)
-* **Sand Touching Ceremony**: ⭐ - (*By Realjayguidepro*)
-* **Solar Energy**: ⭐⭐⭐ - (*By Huongphan*)
-* **The Colouring**: ⭐ - (*By broteching*)
-* **Tropical Archipelago Island**: ⭐⭐⭐ - (*By Ploutze*)
+* **Astral Forest**: ⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Sand Touching Ceremony**: ⭐ - (*By [Realjayguidepro](https://www.roblox.com/users/904746566/profile)*)
+* **Solar Energy**: ⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **The Colouring**: ⭐ - (*By [broteching](https://www.roblox.com/users/2988241261/profile)*)
+* **Tropical Archipelago Island**: ⭐⭐⭐ - (*By [Ploutze](https://www.roblox.com/users/999733268/profile)*)
 
 ## Revamped Maps
 
-* **Spooky Night**: ⭐⭐⭐⭐ - (*By @Huongphan*)
+* **Spooky Night**: ⭐⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
 
 </details>
 
-[details="New Features / Bug Fixes + Changes"]
+<details>
+
+<summary>New Features / Bug Fixes + Changes</summary>
 
 ## New Features:
 * Filters for the map choosing UI (Filter by map difficulty and theme)
@@ -180,28 +186,32 @@ Titles:
 
 ---
 
-[details="New Hire Update"]
+<details>
+
+<summary>New Hire Update</summary>
 
 # New Hire Update (*November 14th, 2024*)
 
-[details="New Maps / Map Changes"]
+<details>
+
+<summary>New Maps / Map Changes</summary>
 
 ## New Maps
 
-* **Autumn Falling Day**: ⭐⭐ - (*By Huongphan*)
-* **Cybercore Evolution**: ⭐⭐⭐ - (*By Huongphan*)
-* **Eroded Badlands**: ⭐⭐ - (*By DueTheManOut*)
-* **Ethereal Lands**: ⭐⭐ - (*By CursedBurning*)
-* **Radio Tech**: ⭐ - (*By broteching*)
-* **Savannah Village**: ⭐⭐ - (*By Huongphan*)
-* **Sunset Village**: ⭐⭐ - (*By Huongphan*)
-* **Temple Eclipse**: ⭐⭐⭐ - (*By Huongphan*)
-* **Timekept Sakura**: ⭐ - (*By Solar_Sxstem*)
-* **Western Town**: ⭐ - (*By Ploutze*)
+* **Autumn Falling Day**: ⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Cybercore Evolution**: ⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Eroded Badlands**: ⭐⭐ - (*By [DueTheManOut](https://www.roblox.com/users/1406405053/profile)*)
+* **Ethereal Lands**: ⭐⭐ - (*By [CursedBurning](https://www.roblox.com/users/509855686/profile)*)
+* **Radio Tech**: ⭐ - (*By [broteching](https://www.roblox.com/users/2988241261/profile)*)
+* **Savannah Village**: ⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Sunset Village**: ⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Temple Eclipse**: ⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Timekept Sakura**: ⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*)
+* **Western Town**: ⭐ - (*By [Ploutze](https://www.roblox.com/users/999733268/profile)*)
 
 ## Revamped Maps
 
-* **Purple Plaza**: ⭐⭐⭐ - (*By MysterE99*)
+* **Purple Plaza**: ⭐⭐⭐ - (*By [MysterE99](https://www.roblox.com/users/151690121/profile)*)
 
 ## Renamed Maps
 
@@ -209,7 +219,9 @@ Titles:
 
 </details>
 
-[details="New Items / Item Changes"]
+<details>
+
+<summary>New Items / Item Changes</summary>
 
 ## New Items
 
@@ -246,15 +258,17 @@ Effects:
 
 ### Removed Items
 
-* **Abducting** (*Effect*) (*by abrahamabugri*) (*Replaced with the Watchful Eye effect*)
-* **Corrupted Aura** (*Effect*) (*by abrahamabugri*) (*Replaced with the Power of the Crystals effect*)
-* **Cosmic Swirl** (*Effect*) (*by abrahamabugri*) (*Replaced with the Confetti Trail effect*)
-* **Enlightened** (*Effect*) (*by abrahamabugri*) (*Replaced with the Flower Ring effect*)
-* **Zee's Cotton Candy** (*Gear*) (*by ChampionBuilder*) (*Replaced with the Top Secret Briefcase gear*)
+* **Abducting** (*Effect*) (*by [abrahamabugri](https://www.roblox.com/users/604060894/profile)*) (*Replaced with the Watchful Eye effect*)
+* **Corrupted Aura** (*Effect*) (*by [abrahamabugri](https://www.roblox.com/users/604060894/profile)*) (*Replaced with the Power of the Crystals effect*)
+* **Cosmic Swirl** (*Effect*) (*by [abrahamabugri](https://www.roblox.com/users/604060894/profile)*) (*Replaced with the Confetti Trail effect*)
+* **Enlightened** (*Effect*) (*by [abrahamabugri](https://www.roblox.com/users/604060894/profile)*) (*Replaced with the Flower Ring effect*)
+* **Zee's Cotton Candy** (*Gear*) (*by [ChampionBuilder](https://www.roblox.com/users/2040318/profile)*) (*Replaced with the Top Secret Briefcase gear*)
 
 </details>
 
-[details="New Features / Bug Fixes + Changes"]
+<details>
+
+<summary>New Features / Bug Fixes + Changes</summary>
 
 ## Major Features / Changes
 
