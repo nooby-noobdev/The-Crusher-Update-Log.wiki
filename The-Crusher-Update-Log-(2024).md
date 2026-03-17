@@ -47,7 +47,7 @@
 
 * **Day 15: Snow Trail** (*Effect*)
 * **Day 18: Snowflake** (*Title*)
-* **Day 21: Noob Hot Chocolate** (*Gear*) (*by [Linkinthegamer](https://www.roblox.com/users/792651524/profile)*)
+* **Day 21: Noob Hot Chocolate** (*Gear*) (*by [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*)
 * **Day 23: Gingerbread** (*Title*) (*by [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
 
 ### Christmas Crate Items
@@ -81,10 +81,10 @@ Titles:
 * **Sprinkling Snowflakes** (*Effect*) (*10 Baubles*)
 * **Jack Frost** (*Gear*) (*20 Baubles*)
 * **Merry** (*Title*) (*30 Baubles*) (*by [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
-* **Snowy Burst** (*Effect*) (*45 Baubles*) (*by [Linkinthegamer](https://www.roblox.com/users/792651524/profile)*)
+* **Snowy Burst** (*Effect*) (*45 Baubles*) (*by [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*)
 * **Peppermint** (*Title*) (*65 Baubles*) (*by [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
 * **Christmas Tree Launcher** (*Gear*) (*75 Baubles*)
-* **Christmas Star** (*Effect*) (*90 Baubles*) (*by [Linkinthegamer](https://www.roblox.com/users/792651524/profile)*)
+* **Christmas Star** (*Effect*) (*90 Baubles*) (*by [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*)
 * **Avalanche** (*Death*) (*120 Baubles*)
 * **Bauble Master** (*Effect*) (*500 Baubles*)
 * **Baubillionaire** (*Title*) (*1000 Baubles*)
