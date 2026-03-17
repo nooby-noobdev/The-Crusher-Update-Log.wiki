@@ -34,21 +34,21 @@
 
 ## New Maps
 
-* **Quadrants of Tribute**: ⭐⭐⭐⭐⭐ - (*By Solar_Sxstem*)
+* **Quadrants of Tribute**: ⭐⭐⭐⭐⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*)
 
 ## Returning Maps
 
-* **Ancropolis**: ⭐⭐⭐⭐ - (*By dieedinside & AlvinFireplaysroblox*)
-* **Broken Dream**: ⭐⭐⭐⭐ - (*By dieedinside*)
-* **Climate Change**: ⭐ - (*By fearfinley*)
-* **Downward**: ⭐⭐⭐ - (*By Sleepy_SamT*)
-* **Get Eaten!**: ⭐⭐⭐ - (*By ObbyBuilder02*)
-* **Giant's Shelves**: ⭐ - (*By lexsolon1*)
-* **Heaven to Hell**: ⭐⭐ - (*By ObbyBuilder02*)
-* **Mythical Ancientness**: ⭐⭐⭐⭐⭐ - (*By Huongphan*)
-* **Roblox Games**: ⭐⭐ - (*By ObbyBuilder02*)
-* **Schooled**: ⭐⭐ - (*By nuaci & dieedinside*)
-* **Under Mechanics**: ⭐⭐⭐⭐ - (*By Domarnix*)
+* **Ancropolis**: ⭐⭐⭐⭐ - (*By [dieedinside](https://www.roblox.com/users/524683478/profile) & [AlvinFireplaysroblox](https://www.roblox.com/users/146112522/profile)*)
+* **Broken Dream**: ⭐⭐⭐⭐ - (*By [dieedinside](https://www.roblox.com/users/524683478/profile)*)
+* **Climate Change**: ⭐ - (*By [fearfinley](https://www.roblox.com/users/39125649/profile)*)
+* **Downward**: ⭐⭐⭐ - (*By [Sleepy_SamT](https://www.roblox.com/users/25326561/profile)*)
+* **Get Eaten!**: ⭐⭐⭐ - (*By [ObbyBuilder02](https://www.roblox.com/users/63806682/profile)*)
+* **Giant's Shelves**: ⭐ - (*By [lexsolon1](https://www.roblox.com/users/20747619/profile)*)
+* **Heaven to Hell**: ⭐⭐ - (*By [ObbyBuilder02](https://www.roblox.com/users/63806682/profile)*)
+* **Mythical Ancientness**: ⭐⭐⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Roblox Games**: ⭐⭐ - (*By [ObbyBuilder02](https://www.roblox.com/users/63806682/profile)*)
+* **Schooled**: ⭐⭐ - (*By [nuaci](https://www.roblox.com/users/35881498/profile) & [dieedinside](https://www.roblox.com/users/524683478/profile)*)
+* **Under Mechanics**: ⭐⭐⭐⭐ - (*By [Domarnix](https://www.roblox.com/users/299664213/profile)*)
 
 </details>
 
@@ -80,8 +80,8 @@
 
 ### Code Items
 
-* **Crusher Pom-Poms** (*Gear*) (*Code "11years"*) (By Nooby_Dev)
-* **Crusher Briefcase** (*Gear*) (*Code "crusherfiling"*) (*1111 Stock*) (By Nooby_Dev)
+* **Crusher Pom-Poms** (*Gear*) (*Code "11years"*) (By [Nooby_Dev](https://www.roblox.com/users/792651524/profile))
+* **Crusher Briefcase** (*Gear*) (*Code "crusherfiling"*) (*1111 Stock*) (By [Nooby_Dev](https://www.roblox.com/users/792651524/profile))
 
 </details>
 
@@ -116,14 +116,14 @@
 
 ## New Maps
 
-* **Cyberchrome**: ⭐⭐ - (*By bielroblox34*)
-* **Jungle Descent**: ⭐⭐ - (*By Leuminite*)
-* **Romantic Love**: ⭐ - (*By Huongphan*)
-* **Zenith Twilight**: ⭐⭐⭐⭐ - (*By Solar_Sxstem & Leuminite*)
+* **Cyberchrome**: ⭐⭐ - (*By [bielroblox34](https://www.roblox.com/users/670020427/profile)*)
+* **Jungle Descent**: ⭐⭐ - (*By [Leuminite](https://www.roblox.com/users/1041676832/profile)*)
+* **Romantic Love**: ⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Zenith Twilight**: ⭐⭐⭐⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile) & [Leuminite](https://www.roblox.com/users/1041676832/profile)*)
 
 ## Revamped Maps
 
-* **Aphrodite's Agony**: ⭐⭐⭐⭐⭐ - (*By Solar_Sxstem*)
+* **Aphrodite's Agony**: ⭐⭐⭐⭐⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*)
 
 </details>
 
@@ -168,8 +168,8 @@
 
 ### Valentine's Bundle 2025 Items
 
-* **Berry Sweet Boba** (*Gear*) (*by Vliec*)
-* **Valentine's Crush** (*Effect*) (*by Harsh_Here*)
+* **Berry Sweet Boba** (*Gear*) (*By [Vliec](https://www.roblox.com/users/21473630/profile)*)
+* **Valentine's Crush** (*Effect*) (*By [Harsh_Here](https://www.roblox.com/users/172615981/profile)*)
 * **Lovebird** (*Title*)
 * **Cupid's Arrow** (*Death*)
 
@@ -216,17 +216,17 @@
 
 ### Removed Maps
 
-* **Chocolate Land**: ⭐⭐ - (*By AlexMycroft*)
-* **Christmas Trial**: ⭐ - (*By KielHGT*)
-* **Festive District**: ⭐⭐⭐ - (*By Crimzoen & Alcaydes*)
-* **Glacial Depths**: ⭐⭐⭐⭐ - (*By Irla_stas*)
-* **Instruments**: ⭐⭐⭐ - (*By Watumn*)
-* **Lost and Forgotten**: ⭐⭐⭐⭐ - (*By DueTheManOut*)
-* **Magical Forest**: ⭐⭐⭐ - (*By AlvinFireplaysroblox & variousloner*)
-* **Snowy Odyssey**: ⭐⭐ - (*By joyeuxjun*)
-* **Urban Anarchy**: ⭐⭐⭐ - (*By AcidSpittingLlama*)
-* **Visiting Santa**: ⭐⭐ - (*By AlvinFireplaysroblox*)
-* **Wintry Depths**: ⭐⭐ - (*By DoorTamer*)
+* **Chocolate Land**: ⭐⭐ - (*By [AlexMycroft](https://www.roblox.com/users/545838502/profile)*)
+* **Christmas Trial**: ⭐ - (*By [KielHGT](https://www.roblox.com/users/639186593/profile)*)
+* **Festive District**: ⭐⭐⭐ - (*By [Crimzoen](https://www.roblox.com/users/1041676832/profile) & [Alcaydes](https://www.roblox.com/users/411681035/profile)*)
+* **Glacial Depths**: ⭐⭐⭐⭐ - (*By [Irla_stas](https://www.roblox.com/users/286243614/profile)*)
+* **Instruments**: ⭐⭐⭐ - (*By [Watumn](https://www.roblox.com/users/371853389/profile)*)
+* **Lost and Forgotten**: ⭐⭐⭐⭐ - (*By [DueTheManOut](https://www.roblox.com/users/1406405053/profile)*)
+* **Magical Forest**: ⭐⭐⭐ - (*By [AlvinFireplaysroblox ](https://www.roblox.com/users/146112522/profile)& [variousloner](https://www.roblox.com/users/454865873/profile)*)
+* **Snowy Odyssey**: ⭐⭐ - (*By [joyeuxjun](https://www.roblox.com/users/158866400/profile)*)
+* **Urban Anarchy**: ⭐⭐⭐ - (*By [AcidSpittingLlama](https://www.roblox.com/users/16982062/profile)*)
+* **Visiting Santa**: ⭐⭐ - (*By [AlvinFireplaysroblox](https://www.roblox.com/users/146112522/profile)*)
+* **Wintry Depths**: ⭐⭐ - (*By [DoorTamer](https://www.roblox.com/users/53665525/profile)*)
 
 </details>
 
@@ -281,7 +281,7 @@
 
 ## Minor Bug Fixes / Changes:
 * Changed credits for the Noob Hot Chocolate, BiggerHead Potion and OOF items from Linkinthegamer to Noob Head Studios
-* All mentions of Linkinthegamer in game are now replaced with Nooby_Dev
+* All mentions of [Linkinthegamer](https://www.roblox.com/users/792651524/profile) in game are now replaced with [Nooby_Dev](https://www.roblox.com/users/792651524/profile)
 * Fixed a bug where the bricks placed by the Trowel gear would not have collisions between each other
 * Fixed a bug where ragdoll based death effects had collisions on the end of the arms
 * Fixed a bug where players who die with the Shuffle death effect equipped sometimes didn't have their death play for their client, and never had their death play for others
