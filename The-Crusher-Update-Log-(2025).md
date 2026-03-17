@@ -1088,14 +1088,339 @@ The following maps have stayed after the 10th anniversary update, despite them b
 
 ### Weekly Shop Items
 
+<details>
+
+<summary>Week 1 (2025-03-6)</summary>
+
 * **Epicsauce** (*Gear*) (*570 Coins*)
 * **Mystic Cloud** (*Effect*) (*900 Coins*)
 * **Imaginative** (*Title*) (*1750 Coins*)
-* **Stiffen** (*Death*) (*800 Coins*)
+* **Stiffen** (*Death*) (*By [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*) (*800 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 2 (2025-03-13)</summary>
+
+* **Flowersplosian** (*Gear*) (*670 Coins*)
+* **Inflatable Saxophone** (*Gear*) (*820 Coins*)
+* **Thinking Emojis** (*Effect*) (*750 Coins*)
+* **Mythical** (*Title*) (*1200 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 3 (2025-03-20)</summary>
+
+* **Crazy** (*Title*) (*880 Coins*)
+* **Blue Smoke** (*Effect*) (*500 Coins*)
+* **Floating Flower** (*Effect*) (*By [Vliec](https://www.roblox.com/users/21473630/profile)*) (*1030 Coins*)
+* **Tennis Racket** (*Gear*) (*430 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 4 (2025-03-27)</summary>
+
+* **Golf Balls** (*Effect*) (*360 Coins*)
+* **Loaded** (*Title*) (*2500 Coins*)
+* **Swedish** (*Title*) (*460 Coins*)
+* **Giant Ninja Star** (*Gear*) (*600 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 5 (2025-04-03)</summary>
+
+* **Cameras** (*Effect*) (*340 Coins*)
+* **☝️🤓** (*Title*) (*3140 Coins*)
+* **Game Studio Executive Briefcase** (*Gear*) (*1980 Coins*)
+* **Quantumise** (*Death*) (*By [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*) (*2280 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 6 (2025-04-10)</summary>
+
+* **Anubis Staff** (*Gear*) (*1370 Coins*)
+* **Ra'k Guitar** (*Gear*) (*720 Coins*)
+* **Sandstorm** (*Effect*) (*By [Harsh_Here](https://www.roblox.com/users/172615981/profile)*) (*650 Coins*)
+* **Plucky** (*Title*) (*230 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 7 (2025-04-17)</summary>
+
+* **##########** (*Title*) (*1230 Coins*)
+* **Bloxxers** (*Effect*) (*270 Coins*)
+* **Wispy Sparkles** (*Effect*) (*By [Harsh_Here](https://www.roblox.com/users/172615981/profile)*) (*710 Coins*)
+* **Ticket Launcher** (*Gear*) (*840 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 8 (2025-04-24)</summary>
+
+* **Devious Devil** (*Effect*) (*By [KingFireLOL97](https://www.roblox.com/users/73091824/profile)*) (*2666 Coins*)
+* **Psycho** (*Title*) (*1970 Coins*)
+* **Loser** (*Title*) (*920 Coins*)
+* **Bacon Frying Pan** (*Gear*) (*420 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 9 (2025-05-01)</summary>
+
+* **Sea Sorcerer Staff** (*Gear*) (*2420 Coins*)
+* **Supernova** (*Effect*) (*By [Vliec](https://www.roblox.com/users/21473630/profile)*) (*2050 Coins*)
+* **Superhero** (*Title*) (*1940 Coins*)
+* **Separate** (*Death*) (*660 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 10 (2025-05-08)</summary>
+
+* **iLift Three** (*Gear*) (*1300 Coins*)
+* **Nunchucks** (*Gear*) (*580 Coins*)
+* **Target** (*Effect*) (*By [khankord](https://www.roblox.com/users/351158656/profile)*) (*960 Coins*)
+* **Boxer** (*Title*) (*320 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 11 (2025-05-15)</summary>
+
+* **Norwegian** (*Title*) (*1250 Coins*)
+* **Cars** (*Effect*) (*220 Coins*)
+* **Strawberries** (*Effect*) (*370 Coins*)
+* **Slushie** (*Gear*) (*480 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 12 (2025-05-22)</summary>
+
+* **Heartbeat** (*Effect*) (*By [Harsh_Here](https://www.roblox.com/users/172615981/profile)*) (*1360 Coins*)
+* **Lionhearted** (*Title*) (*1490 Coins*)
+* **Charismatic** (*Title*) (*810 Coins*)
+* **Overseer Teddy** (*Gear*) (*2660 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 13 (2025-05-29)</summary>
+
+* **Personal Fighter Jets** (*Gear*) (*970 Coins*)
+* **Space Aura** (*Effect*) (*By [Harsh_Here](https://www.roblox.com/users/172615981/profile)*) (*1270 Coins*)
+* **Galactic** (*Title*) (*By [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*) (*1380 Coins*)
+* **Rocket Head** (*Death*) (*1960 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 14 (2025-06-06)</summary>
+
+* **Rainbow Fireworks** (*Gear*) (*620 Coins*)
+* **Powerful Paintbrush** (*Gear*) (*780 Coins*)
+* **RGB Tower** (*Effect*) (*By [Harsh_Here](https://www.roblox.com/users/172615981/profile)*) (*1220 Coins*)
+* **Dazzling** (*Title*) (*990 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 15 (2025-06-12)</summary>
+
+* **Leafy** (*Title*) (*1350 Coins*)
+* **Leafy Ring** (*Effect*) (*1420 Coins*)
+* **Leafy Trail** (*Effect*) (*910 Coins*)
+* **Vine Staff** (*Gear*) (*2330 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 16 (2025-06-19)</summary>
+
+* **Flushed** (*Effect*) (*650 Coins*)
+* **Mungus** (*Title*) (*680 Coins*)
+* **Silly** (*Title*) (*610 Coins*)
+* **Man Face Drink Cup** (*Gear*) (*By [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*) (*690 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 17 (2025-06-26)</summary>
+
+* **Necromancer Staff** (*Gear*) (*1770 Coins*)
+* **Boss** (*Title*) (*770 Coins*)
+* **Vitality** (*Effect*) (*By [khankord](https://www.roblox.com/users/351158656/profile)*) (*630 Coins*)
+* **Textureless** (*Death*) (*By [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*) (*404 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 18 (2025-07-03)</summary>
+
+* **Pom-Poms** (*Gear*) (*550 Coins*)
+* **Selfie Stick** (*Gear*) (*760 Coins*)
+* **Vivid Stars** (*Effect*) (*By [Harsh_Here](https://www.roblox.com/users/172615981/profile)*) (*860 Coins*)
+* **Popular** (*Title*) (*450 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 19 (2025-07-10)</summary>
+
+* **Tired** (*Title*) (*By [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*) (*400 Coins*)
+* **Twilight Dream** (*Effect*) (*By [KingFireLOL97](https://www.roblox.com/users/73091824/profile)*) (*3250 Coins*)
+* **Dizzying** (*Effect*) (*By [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*) (*1150 Coins*)
+* **Big Stick** (*Gear*) (*390 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 20 (2025-07-17)</summary>
+
+* **Fall** (*Effect*) (*By [Harsh_Here](https://www.roblox.com/users/172615981/profile)*) (*640 Coins*)
+* **Bloomer** (*Title*) (*730 Coins*)
+* **Natural** (*Title*) (*250 Coins*)
+* **Earth Horn** (*Gear*) (*2020 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 21 (2025-07-24)</summary>
+
+* **Steampunk Zapper** (*Gear*) (*1280 Coins*)
+* **Vortex** (*Effect*) (*By [Harsh_Here](https://www.roblox.com/users/172615981/profile)*) (*1040 Coins*)
+* **Hazardous** (*Title*) (*1270 Coins*)
+* **Shatter** (*Death*) (*1100 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 22 (2025-07-31)</summary>
+
+* **Throwing Bolts** (*Gear*) (*530 Coins*)
+* **Menacing Mage Energy Ball** (*Gear*) (*1260 Coins*)
+* **The Yellow Strange** (*Effect*) (*By [Ciraey](https://www.roblox.com/users/780185167/profile)*) (*2400 Coins*)
+* **Bright** (*Title*) (*350 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 23 (2025-08-07)</summary>
+
+* **Chef** (*Title*) (*380 Coins*)
+* **Pizza Slices** (*Effect*) (*470 Coins*)
+* **Rich Tea Biscuits** (*Effect*) (*980 Coins*)
+* **Watermelon Launcher** (*Gear*) (*510 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 24 (2025-08-14)</summary>
+
+* **Blossoming** (*Effect*) (*By [i_saturnx](https://www.roblox.com/users/86167220/profile)*) (*940 Coins*)
+* **Aromatic** (*Title*) (*540 Coins*)
+* **Fragrant** (*Title*) (*1470 Coins*)
+* **Flower Crossbow** (*Gear*) (*740 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 25 (2025-08-21)</summary>
+
+* **Mega Mallet** (*Gear*) (*4900 Coins*)
+* **Springs** (*Effect*) (*330 Coins*)
+* **Inexplicable** (*Title*) (*590 Coins*)
+* **Springboard** (*Death*) (*By [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*) (*3500 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 26 (2025-08-28)</summary>
+
+* **Protest Sign: Save the Noobs** (*Gear*) (*560 Coins*)
+* **Biggerhead Potion** (*Gear*) (*By [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*) (*520 Coins*)
+* **OOF** (*Effect*) (*By [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*) (*700 Coins*)
+* **Newbie** (*Title*) (*By [Xcellent_Nooby](https://www.roblox.com/users/635895155/profile)*) (*790 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 27 (2025-09-04)</summary>
+
+* **Nice** (*Title*) (*210 Coins*)
+* **Protected** (*Effect*) (*By [Ciraey](https://www.roblox.com/users/780185167/profile)*) (*1240 Coins*)
+* **Zany Trail** (*Effect*) (*By [khankord](https://www.roblox.com/users/351158656/profile)*) (*830 Coins*)
+* **Green Hyperlaser Gun** (*Gear*) (*1400 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 28 (2025-09-11)</summary>
+
+* **Confused** (*Effect*) (*By [khankord](https://www.roblox.com/users/351158656/profile)*) (*555 Coins*)
+* **Limited** (*Title*) (*10 Coins*)
+* **Wealthy** (*Title*) (*10000 Coins*)
+* **Bandit Dog** (*Gear*) (*1490 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 29 (2025-09-18)</summary>
+
+* **8-Bit Crossbow** (*Gear*) (*870 Coins*)
+* **8-Bit Noobs** (*Effect*) (*440 Coins*)
+* **Pixelated** (*Title*) (*310 Coins*)
+* **Game Over** (*Death*) (*By [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*) (*1985 Coins*)
+
+</details>
+
+<details>
+
+<summary>Week 30 (2025-09-25)</summary>
+
+* **Brick** (*Death*) (*410 Coins*)
+* **Banned** (*Death*) (*By [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*) (*2010 Coins*)
+* **Pause** (*Death*) (*300 Coins*)
+* **Trapdoor** (*Death*) (*By [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*) (*2800 Coins*)
+
+</details>
 
 ### Code Items
 
-* **Crusher Cake** (*Gear*) (*By [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*) (*Code "10thanniversary"*)
+* **Crusher Cake** (*Gear*) (*By [[Nooby_Dev](https://www.roblox.com/users/792651524/profile)](https://www.roblox.com/users/792651524/profile)*) (*Code "10thanniversary"*)
 
 ### Badge Items
 
