@@ -72,7 +72,7 @@
 * **Day 19: Winter Ritual** (*Effect*) (*By [Crush_Resist](https://www.roblox.com/users/1057242103/profile)*)
 * **Day 22: Polar** (*Title*) (*By [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
 * **Day 24: Present Launcher** (*Gear*)
-* **Day 25: Gifted** (*Death*) (*By [Linkinthegamer](https://www.roblox.com/users/792651524/profile)*)
+* **Day 25: Gifted** (*Death*) (*By [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*)
 
 ### New Santa's Festive Shop Items
 
@@ -334,11 +334,11 @@
 * **Webbed** (*Effect*) (*75 Pumpkins*) (*By [xnite77](https://www.roblox.com/users/4399446295/profile)*)
 * **Halloween Ray Gun** (*Gear*) (*90 Pumpkins*)
 * **Grim** (*Title*) (*120 Pumpkins*) (*By [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
-* **Coffin** (*Death*) (*150 Pumpkins*) (*By [Linkinthegamer](https://www.roblox.com/users/792651524/profile)*)
+* **Coffin** (*Death*) (*150 Pumpkins*) (*By [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*)
 * **Bewitched** (*Title*) (*175 Pumpkins*) (*By [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
 * **Unnerving** (*Title*) (*225 Pumpkins*) (*By [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
 * **Witch Wand** (*Gear*) (*250 Pumpkins*)
-* **Spider of Prey** (*Death*) (*300 Pumpkins*) (*By [Linkinthegamer](https://www.roblox.com/users/792651524/profile)*)
+* **Spider of Prey** (*Death*) (*300 Pumpkins*) (*By [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*)
 * **Pumpkin Master** (*Effect*) (*500 Pumpkins*)
 * **Pumpkinaire** (*Title*) (*1000 Pumpkins*)
 
@@ -586,7 +586,7 @@
 * **Tropical** (*Title*) (*155 Shells*) (*By [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
 * **The Fiery Sun** (*Gear*) (*200 Shells*)
 * **Sunburnt** (*Title*) (*225 Shells*)
-* **Coconut** (*Death*) (*330 Shells*) (*By [Linkinthegamer](https://www.roblox.com/users/792651524/profile)*)
+* **Coconut** (*Death*) (*330 Shells*) (*By [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*)
 * **Shell Master** (*Effect*) (*500 Shells*)
 * **Shellionaire** (*Title*) (*1000 Shells*)
 
@@ -855,7 +855,7 @@ Titles:
 * **Protest Sign: Egg Hunt Nao** (*Gear*) (*9 Eggs*)
 * **Eggshot** (*Gear*) (*15 Eggs*)
 * **Egg Suit** (*Effect*) (*45 Eggs*)
-* **Moai** (*Death*) (*50 Eggs*) (*By [Linkinthegamer](https://www.roblox.com/users/792651524/profile)*)
+* **Moai** (*Death*) (*50 Eggs*) (*By [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*)
 * **Eggionaire** (*Title*) (*300 Eggs*)
 
 *All other items in Easter Bunny's Egg Shop are items that have released in the coin shop in previous years*
@@ -916,7 +916,7 @@ Titles:
 
 ## New Maps:
 
-* **Criss Cross**: ⭐⭐⭐ - (*By [Linkinthegamer](https://www.roblox.com/users/792651524/profile) & [Zeplicah](https://www.roblox.com/users/1667911408/profile)*)
+* **Criss Cross**: ⭐⭐⭐ - (*By [Nooby_Dev](https://www.roblox.com/users/792651524/profile) & [Zeplicah](https://www.roblox.com/users/1667911408/profile)*)
 * **Four Corners**: N/A - (*By [TypicalType](https://www.roblox.com/users/7568292/profile)*) (*One day only*)
 * **Where are the Boundaries?**: ⭐⭐⭐ - (*By [Viralz](https://www.roblox.com/users/61118784/profile)*) (*One day only*)
 * **Where is the Goal?**: ⭐⭐ - (*By [Wittigs](https://www.roblox.com/users/707397650/profile)*) (*One day only*)
@@ -1070,10 +1070,10 @@ The following maps have stayed after the 10th anniversary update, despite them b
 ### Coin Shop Items
 
 * **Binoculars** (*Gear*) (*730 Coins*) (*Permanent*)
-* **Crusher** (*Death*) (*10000 Coins*) (*By [Linkinthegamer](https://www.roblox.com/users/792651524/profile)*) (*Permanent*)
+* **Crusher** (*Death*) (*10000 Coins*) (*By [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*) (*Permanent*)
 
-* **Protest Sign: Crushers Are For Crushing** (*Gear*) (*500 Coins*) (*By [Linkinthegamer](https://www.roblox.com/users/792651524/profile)*)
-* **Crusher Balloon** (*Gear*) (*150 Coins*) (*By [Linkinthegamer](https://www.roblox.com/users/792651524/profile)*)
+* **Protest Sign: Crushers Are For Crushing** (*Gear*) (*500 Coins*) (*By [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*)
+* **Crusher Balloon** (*Gear*) (*150 Coins*) (*By [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*)
 * **Confetti Cannon** (*Gear*) (*1800 Coins*)
 * **2015 Fireworks** (*Gear*) (*2015 Coins*)
 * **2015 Logos** (*Effect*) (*150 Coins*)
@@ -1095,7 +1095,7 @@ The following maps have stayed after the 10th anniversary update, despite them b
 
 ### Code Items
 
-* **Crusher Cake** (*Gear*) (*By [Linkinthegamer](https://www.roblox.com/users/792651524/profile)*) (*Code "10thanniversary"*)
+* **Crusher Cake** (*Gear*) (*By [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*) (*Code "10thanniversary"*)
 
 ### Badge Items
 
@@ -1243,7 +1243,7 @@ The following maps have stayed after the 10th anniversary update, despite them b
 
 ### Code Items
 
-* **Valentine** (*Title*) (*By [Linkinthegamer](https://www.roblox.com/users/792651524/profile)*) (*Code "valentines2025"*)
+* **Valentine** (*Title*) (*By [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*) (*Code "valentines2025"*)
 
 </details>
 
