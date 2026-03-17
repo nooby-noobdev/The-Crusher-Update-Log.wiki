@@ -12,23 +12,23 @@
 
 ## New Maps
 
-* **Green Winter**: ⭐⭐ - (*By broteching*) (*Day 13*)
-* **Festive District**: ⭐⭐⭐ - (*By Crimzoen & Alcaydes*) (*Day 15*)
-* **Frigid Fortress**: ⭐⭐⭐⭐⭐ - (*By Solar_Sxstem*) (*Day 17*)
-* **Snowy Odyssey**: ⭐⭐ - (*By joyeuxjun*) (*Day 18*)
-* **Building Shift**: ⭐⭐⭐ - (*By NoahYTGamerT & ilover_FE2*) (*Day 20*)
-* **Ultimate Wordrealm**: ⭐⭐⭐ - (*By Solar_Sxstem*) (*Day 20*)
-* **Neonderium II**: ⭐⭐⭐⭐ - (*By Harsh_Here & AkiraHaruko*) (*Day 22*)
-* **Sugar Factory**: ⭐⭐ - (*By CursedBurning & Eqwalia*) (*Day 25*)
+* **Green Winter**: ⭐⭐ - (*By [broteching](https://www.roblox.com/users/2988241261/profile)*) (*Day 13*)
+* **Festive District**: ⭐⭐⭐ - (*By [Crimzoen](https://www.roblox.com/users/1041676832/profile) & [Alcaydes](https://www.roblox.com/users/411681035/profile)*) (*Day 15*)
+* **Frigid Fortress**: ⭐⭐⭐⭐⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*) (*Day 17*)
+* **Snowy Odyssey**: ⭐⭐ - (*By [joyeuxjun](https://www.roblox.com/users/158866400/profile)*) (*Day 18*)
+* **Building Shift**: ⭐⭐⭐ - (*By [NoahYTGamerT](https://www.roblox.com/users/2017011536/profile) & [ilover_FE2](https://www.roblox.com/users/5480879135/profile)*) (*Day 20*)
+* **Ultimate Wordrealm**: ⭐⭐⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*) (*Day 20*)
+* **Neonderium II**: ⭐⭐⭐⭐ - (*By [Harsh_Here](https://www.roblox.com/users/172615981/profile) & [AkiraHaruko](https://www.roblox.com/users/133854792/profile)*) (*Day 22*)
+* **Sugar Factory**: ⭐⭐ - (*By [CursedBurning](https://www.roblox.com/users/509855686/profile) & [Eqwalia](https://www.roblox.com/users/469290392/profile)*) (*Day 25*)
 
 ## Revamped Maps
 
-* **Christmas Trial**: ⭐ - (*By KielHGT*) (*Day 13*)
-* **River Valley**: ⭐⭐⭐⭐ - (*By joyeuxjun*) (*Day 24*)
+* **Christmas Trial**: ⭐ - (*By [KielHGT](https://www.roblox.com/users/639186593/profile)*) (*Day 13*)
+* **River Valley**: ⭐⭐⭐⭐ - (*By [joyeuxjun](https://www.roblox.com/users/158866400/profile)*) (*Day 24*)
 
 ## Removed Maps
 
-* **Natural Disasters**: ⭐⭐⭐ - (*By IlluminatedDawn & iFieryFlame*)
+* **Natural Disasters**: ⭐⭐⭐ - (*By [IlluminatedDawn](https://www.roblox.com/users/38173842/profile) & [iFieryFlame](https://www.roblox.com/users/117556711/profile)*)
 
 </details>
 
@@ -67,12 +67,12 @@
 
 ### 6 New Advent Calendar Items
 
-* **Day 15: Present Basket** (*Gear*) (*by Vliec*)
-* **Day 17: Blissful** (*Title*) (*by cooldudemaximus22*)
-* **Day 19: Winter Ritual** (*Effect*) (*by Crush_Resist*)
-* **Day 22: Polar** (*Title*) (*by cooldudemaximus22*)
+* **Day 15: Present Basket** (*Gear*) (*By [Vliec](https://www.roblox.com/users/21473630/profile)*)
+* **Day 17: Blissful** (*Title*) (*By [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
+* **Day 19: Winter Ritual** (*Effect*) (*By [Crush_Resist](https://www.roblox.com/users/1057242103/profile)*)
+* **Day 22: Polar** (*Title*) (*By [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
 * **Day 24: Present Launcher** (*Gear*)
-* **Day 25: Gifted** (*Death*) (*by Linkinthegamer*)
+* **Day 25: Gifted** (*Death*) (*By [Linkinthegamer](https://www.roblox.com/users/792651524/profile)*)
 
 ### New Santa's Festive Shop Items
 
@@ -146,27 +146,27 @@
 
 ## New Maps
 
-* **Aerodynamic Labs**: ⭐ - (*By Bobtopus & AceySpadener2239*)
-* **Bankrupt Bonanza!**: ⭐ - (*By bernesin*)
-* **Castle Territory**: ⭐⭐ - (*By KielHGT*)
-* **Lost and Forgotten**: ⭐⭐⭐⭐ - (*By DueTheManOut*)
-* **Pensive Playscapes**: ⭐⭐⭐ - (*By Solar_Sxstem*)
-* **Rainbow Rainforest**: ⭐⭐⭐ - (*By cerule4nne*)
+* **Aerodynamic Labs**: ⭐ - (*By [Bobtopus](https://www.roblox.com/users/375364232/profile) & [AceySpadener2239](https://www.roblox.com/users/3692728453/profile)*)
+* **Bankrupt Bonanza!**: ⭐ - (*By [bernesin](https://www.roblox.com/users/4603162866/profile)*)
+* **Castle Territory**: ⭐⭐ - (*By [KielHGT](https://www.roblox.com/users/639186593/profile)*)
+* **Lost and Forgotten**: ⭐⭐⭐⭐ - (*By [DueTheManOut](https://www.roblox.com/users/1406405053/profile)*)
+* **Pensive Playscapes**: ⭐⭐⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*)
+* **Rainbow Rainforest**: ⭐⭐⭐ - (*By [cerule4nne](https://www.roblox.com/users/1209082978/profile)*)
 
 ## Returning Maps
 
-* **Underground Quarry**: ⭐⭐⭐⭐ - (*By TenBlocke*)
+* **Underground Quarry**: ⭐⭐⭐⭐ - (*By [TenBlocke](https://www.roblox.com/users/1606382744/profile)*)
 
 ## Removed Maps
 
-* **Adventure World**: ⭐⭐ - (*By Scottifly*)
-* **Autumn Falling Day**: ⭐⭐⭐ - (*By Huongphan*)
-* **Midnight Shadow**: ⭐⭐⭐⭐ - (*By Huongphan*)
-* **Mystical Temple**: ⭐⭐⭐⭐⭐ - (*By Huongphan*)
-* **Mythical Ancientness**: ⭐⭐⭐⭐⭐ - (*By Huongphan*)
-* **Network Hologram**: ⭐⭐⭐⭐⭐ - (*By Huongphan*)
-* **Sports**: ⭐⭐ - (*By Gamer_io*)
-* **Tick Tock Clockworks**: ⭐⭐⭐⭐ - (*By bernesin*)
+* **Adventure World**: ⭐⭐ - (*By [Scottifly](https://www.roblox.com/users/14477031/profile)*)
+* **Autumn Falling Day**: ⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Midnight Shadow**: ⭐⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Mystical Temple**: ⭐⭐⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Mythical Ancientness**: ⭐⭐⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Network Hologram**: ⭐⭐⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Sports**: ⭐⭐ - (*By [Gamer_io](https://www.roblox.com/users/140435371/profile)*)
+* **Tick Tock Clockworks**: ⭐⭐⭐⭐ - (*By [bernesin](https://www.roblox.com/users/4603162866/profile)*)
 
 ## Map Difficulty Changes
 
@@ -229,27 +229,27 @@
 
 ## New Maps
 
-* **Below Zero**: ⭐⭐⭐⭐⭐ - (*By alcaydes*)
-* **Clanky Clunksite**: ⭐⭐⭐ - (*By Acieree, trumpy_bum12 & ToniniPressed*)
-* **Grim-Reaping Hellscape**: ⭐⭐⭐⭐ - (*By Solar_Sxstem*)
-* **Walkway of Seasons**: ⭐⭐ - (*By Solar_Sxstem & chasingyoureyes*)
+* **Below Zero**: ⭐⭐⭐⭐⭐ - (*By [alcaydes](https://www.roblox.com/users/411681035/profile)*)
+* **Clanky Clunksite**: ⭐⭐⭐ - (*By [Acieree](https://www.roblox.com/users/1209082978/profile), [trumpy_bum12](https://www.roblox.com/users/1693417100/profile) & [ToniniPressed](https://www.roblox.com/users/8755933576/profile)*)
+* **Grim-Reaping Hellscape**: ⭐⭐⭐⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*)
+* **Walkway of Seasons**: ⭐⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile) & [chasingyoureyes](https://www.roblox.com/users/83329224/profile)*)
 
 ## Returning Maps
 
-* **Steampunk Volcano**: ⭐⭐⭐⭐ - (*By AngeryCL & Perfectuary*)
+* **Steampunk Volcano**: ⭐⭐⭐⭐ - (*By [AngeryCL](https://www.roblox.com/users/101848196/profile) & [Perfectuary](https://www.roblox.com/users/290894819/profile)*)
 
 ## Removed Maps
 
-* **A Winter Wish**: ⭐ - (*By bernesin*)
-* **Alderney**: ⭐⭐⭐ - (*By Folly_DreamParasite*)
-* **Alluring Hallucination**: ⭐⭐⭐ - (*By AcidSpittingLlama*)
-* **Climate Change**: ⭐ - (*By fearfinley*)
-* **Downward**: ⭐⭐⭐ - (*By Sleepy_SamT*)
-* **Eastern Disaster**: ⭐⭐⭐ - (*By CursedBurning*)
-* **Gloomy Adventure**: ⭐⭐⭐ - (*By Huongphan*)
-* **Green Hill Zone**: ⭐⭐⭐ - (*By StupidZombie343*)
-* **Heaven to Hell**: ⭐⭐ - (*By ObbyBuilder02*)
-* **Tiki Tower**: ⭐⭐ - (*By Ravogan*)
+* **A Winter Wish**: ⭐ - (*By [bernesin](https://www.roblox.com/users/4603162866/profile)*)
+* **Alderney**: ⭐⭐⭐ - (*By [Folly_DreamParasite](https://www.roblox.com/users/120580188/profile)*)
+* **Alluring Hallucination**: ⭐⭐⭐ - (*By [AcidSpittingLlama](https://www.roblox.com/users/16982062/profile)*)
+* **Climate Change**: ⭐ - (*By [fearfinley](https://www.roblox.com/users/39125649/profile)*)
+* **Downward**: ⭐⭐⭐ - (*By [Sleepy_SamT](https://www.roblox.com/users/25326561/profile)*)
+* **Eastern Disaster**: ⭐⭐⭐ - (*By [CursedBurning](https://www.roblox.com/users/509855686/profile)*)
+* **Gloomy Adventure**: ⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Green Hill Zone**: ⭐⭐⭐ - (*By [StupidZombie343](https://www.roblox.com/users/607556120/profile)*)
+* **Heaven to Hell**: ⭐⭐ - (*By [ObbyBuilder02](https://www.roblox.com/users/63806682/profile)*)
+* **Tiki Tower**: ⭐⭐ - (*By [Ravogan](https://www.roblox.com/users/17510776/profile)*)
 
 ## Map Difficulty Changes
 
@@ -288,23 +288,23 @@
 
 ## New Maps
 
-* Autumn Landscapes: ⭐⭐ - (*By Huongphan*)
-* Gloomy Adventure: ⭐⭐⭐ - (*By Huongphan*)
-* Midnight Shadow: ⭐⭐⭐⭐ - (*By Huongphan*)
-* Mossy Shrine: ⭐⭐⭐⭐ - (*By KielHGT*)
-* Witch Valley: ⭐⭐ - (*By Eqwalia*)
+* Autumn Landscapes: ⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* Gloomy Adventure: ⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* Midnight Shadow: ⭐⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* Mossy Shrine: ⭐⭐⭐⭐ - (*By [KielHGT](https://www.roblox.com/users/639186593/profile)*)
+* Witch Valley: ⭐⭐ - (*By [Eqwalia](https://www.roblox.com/users/469290392/profile)*)
 
 ## Removed Maps
 
-* **Cold Mountains**: ⭐⭐⭐ - (*By silentaiko*)
-* **Hidden Valley**: ⭐⭐⭐ - (*By Ologist*)
-* **Farmland**: ⭐⭐ - (*By AlvinFireplaysroblox*)
-* **Rose Sector**: ⭐⭐⭐⭐ - (*By KielHGT*)
-* **Winter Wonderland**: ⭐⭐⭐ - (*By frost2yy*)
+* **Cold Mountains**: ⭐⭐⭐ - (*By [siIentaiko](https://www.roblox.com/users/160152938/profile)*)
+* **Hidden Valley**: ⭐⭐⭐ - (*By [OIogist](https://www.roblox.com/users/148166235/profile)*)
+* **Farmland**: ⭐⭐ - (*By [AlvinFireplaysroblox](https://www.roblox.com/users/146112522/profile)*)
+* **Rose Sector**: ⭐⭐⭐⭐ - (*By [KielHGT](https://www.roblox.com/users/639186593/profile)*)
+* **Winter Wonderland**: ⭐⭐⭐ - (*By [frost2yy](https://www.roblox.com/users/716244644/profile)*)
 
 ## Revamped Maps
 
-* Nightmare Journey: ⭐⭐⭐⭐ - (*By Huongphan*)
+* Nightmare Journey: ⭐⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
 
 </details>
 
@@ -329,16 +329,16 @@
 ### Strange Witch's Spooky Shop Items
 
 * **Curse** (*Death*) (*20 Pumpkins*)
-* **Candy Corns** (*Effect*) (*30 Pumpkins*) (*by xnite77*)
-* **Undead** (*Title*) (*45 Pumpkins*) (*by cooldudemaximus22*)
-* **Webbed** (*Effect*) (*75 Pumpkins*) (*by xnite77*)
+* **Candy Corns** (*Effect*) (*30 Pumpkins*) (*By [xnite77](https://www.roblox.com/users/4399446295/profile)*)
+* **Undead** (*Title*) (*45 Pumpkins*) (*By [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
+* **Webbed** (*Effect*) (*75 Pumpkins*) (*By [xnite77](https://www.roblox.com/users/4399446295/profile)*)
 * **Halloween Ray Gun** (*Gear*) (*90 Pumpkins*)
-* **Grim** (*Title*) (*120 Pumpkins*) (*by cooldudemaximus22*)
-* **Coffin** (*Death*) (*150 Pumpkins*) (*by Linkinthegamer*)
-* **Bewitched** (*Title*) (*175 Pumpkins*) (*by cooldudemaximus22*)
-* **Unnerving** (*Title*) (*225 Pumpkins*) (*by cooldudemaximus22*)
+* **Grim** (*Title*) (*120 Pumpkins*) (*By [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
+* **Coffin** (*Death*) (*150 Pumpkins*) (*By [Linkinthegamer](https://www.roblox.com/users/792651524/profile)*)
+* **Bewitched** (*Title*) (*175 Pumpkins*) (*By [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
+* **Unnerving** (*Title*) (*225 Pumpkins*) (*By [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
 * **Witch Wand** (*Gear*) (*250 Pumpkins*)
-* **Spider of Prey** (*Death*) (*300 Pumpkins*) (*by Linkinthegamer*)
+* **Spider of Prey** (*Death*) (*300 Pumpkins*) (*By [Linkinthegamer](https://www.roblox.com/users/792651524/profile)*)
 * **Pumpkin Master** (*Effect*) (*500 Pumpkins*)
 * **Pumpkinaire** (*Title*) (*1000 Pumpkins*)
 
@@ -355,7 +355,7 @@
 
 ### Miscellaneous Items
 
-* Added the Architect title for lobby builders of The Crusher (IlluminatedDawn and 3orzoi)
+* **Architect** (*Title*) (*Build a lobby ([IlluminatedDawn](https://www.roblox.com/users/38173842/profile) and [3orzoi](https://www.roblox.com/users/14503054/profile))*)
 
 </details>
 
@@ -471,13 +471,13 @@
 
 ## New Maps
 
-* **Dark Forest Science**: ⭐⭐⭐⭐ - (*By blank_text234*)
-* **Eastern Edge**: ⭐⭐ - (*By Eqwalia*)
-* **Little Big Playground**: ⭐⭐ - (*By pani_palli & toxinotber*)
-* **Medieval Seasons**: ⭐⭐ - (*By Huongphan*)
-* **Mystical Temple**: ⭐⭐⭐⭐⭐ - (*By Huongphan*)
-* **Network Hologram**: ⭐⭐⭐⭐⭐ - (*By Huongphan*)
-* **Peaceful Woods**: ⭐⭐ - (*By CatFyte*)
+* **Dark Forest Science**: ⭐⭐⭐⭐ - (*By [blank_text234](https://www.roblox.com/users/1249958930/profile)*)
+* **Eastern Edge**: ⭐⭐ - (*By [Eqwalia](https://www.roblox.com/users/469290392/profile)*)
+* **Little Big Playground**: ⭐⭐ - (*By [pani_palli](https://www.roblox.com/users/4215241952/profile) & [toxinotber](https://www.roblox.com/users/1178190980/profile)*)
+* **Medieval Seasons**: ⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Mystical Temple**: ⭐⭐⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Network Hologram**: ⭐⭐⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Peaceful Woods**: ⭐⭐ - (*By [CatFyte](https://www.roblox.com/users/435510760/profile)*)
 
 </details>
 
@@ -551,10 +551,10 @@
 
 ## New Maps
 
-* **Ancient Water**: ⭐⭐⭐⭐ - (*By Huongphan*)
-* **Aqua Depths**: ⭐⭐ - (*By joyeuxjun*)
-* **Benthic Seafloor**: ⭐⭐ - (*By garrettgamessWW*)
-* **Ocean Temple**: ⭐⭐⭐ - (*By Huongphan*)
+* **Ancient Water**: ⭐⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Aqua Depths**: ⭐⭐ - (*By [joyeuxjun](https://www.roblox.com/users/158866400/profile)*)
+* **Benthic Seafloor**: ⭐⭐ - (*By [garrettgamessWW](https://www.roblox.com/users/881955736/profile)*)
+* **Ocean Temple**: ⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
 
 </details>
 
@@ -569,24 +569,24 @@
 * **Beach Ball** (*Gear*) (*5 Shells*)
 * **Volleyballs** (*Effect*) (*10 Shells*)
 * **Bitey** (*Title*) (*15 Shells*)
-* **Shells** (*Effect*) (*20 Shells*) (*by Harlowthegamer12*)
+* **Shells** (*Effect*) (*20 Shells*) (*By [Harlowthegamer12](https://www.roblox.com/users/905724063/profile)*)
 * **Ultimate Summer Soaker** (*Gear*) (*25 Shells*)
 * **Pool Noodle** (*Gear*) (*30 Shells*)
 * **Starfish** (*Gear*) (*35 Shells*)
-* **Coconutty** (*Title*) (*40 Shells*) (*by cooldudemaximus22*)
+* **Coconutty** (*Title*) (*40 Shells*) (*By [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
 * **Sharkbait** (*Title*) (*45 Shells*)
-* **Hot Headed** (*Effect*) (*50 Shells*) (*by Harsh_Here*)
+* **Hot Headed** (*Effect*) (*50 Shells*) (*By [Harsh_Here](https://www.roblox.com/users/172615981/profile)*)
 * **Shark Launcher** (*Gear*) (*55 Shells*)
-* **Yellow Ringed** (*Effect*) (*65 Shells*) (*by Ciraey*)
+* **Yellow Ringed** (*Effect*) (*65 Shells*) (*By [Ciraey](https://www.roblox.com/users/780185167/profile)*)
 * **Crab Horde** (*Gear*) (*75 Shells*)
 * **Athlete** (*Title*) (*90 Shells*)
-* **Burning Flames** (*Effect*) (*100 Shells*) (*by Maxocado_Avocado*)
+* **Burning Flames** (*Effect*) (*100 Shells*) (*By [Maxocado_Avocado](https://www.roblox.com/users/112784690/profile)*)
 * **Squid Launcher** (*Gear*) (*120 Shells*)
 * **Shark Attack** (*Death*) (*145 Shells*)
-* **Tropical** (*Title*) (*155 Shells*) (*by cooldudemaximus22*)
+* **Tropical** (*Title*) (*155 Shells*) (*By [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
 * **The Fiery Sun** (*Gear*) (*200 Shells*)
 * **Sunburnt** (*Title*) (*225 Shells*)
-* **Coconut** (*Death*) (*330 Shells*) (*by Linkinthegamer*)
+* **Coconut** (*Death*) (*330 Shells*) (*By [Linkinthegamer](https://www.roblox.com/users/792651524/profile)*)
 * **Shell Master** (*Effect*) (*500 Shells*)
 * **Shellionaire** (*Title*) (*1000 Shells*)
 
@@ -635,11 +635,11 @@
 
 ## New Maps
 
-* **Arcade Madness**: ⭐⭐⭐ - (*By broteching*)
-* **Deceitful Peak**: ⭐⭐⭐ - (*By DueTheManOut*)
-* **Evergreen**: ⭐ - (*By Solar_Sxstem*)
-* **Magma Temple**: ⭐⭐⭐⭐ - (*By Huongphan*)
-* **Stormspire Skyscraper**: ⭐⭐ - (*By Solar_Sxstem*)
+* **Arcade Madness**: ⭐⭐⭐ - (*By [broteching](https://www.roblox.com/users/2988241261/profile)*)
+* **Deceitful Peak**: ⭐⭐⭐ - (*By [DueTheManOut](https://www.roblox.com/users/1406405053/profile)*)
+* **Evergreen**: ⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*)
+* **Magma Temple**: ⭐⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Stormspire Skyscraper**: ⭐⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*)
 
 </details>
 
@@ -713,11 +713,11 @@
 
 ## New Maps
 
-* **Biohazard Basin**: ⭐⭐⭐ - (*By garrettgamessWW*)
-* **Evershift Relic**: ⭐ - (*By toxinotber & cosm1cbrownie88*)
-* **Junkyard**: ⭐⭐⭐ - (*By Theoluremz*)
-* **Steampunk Sewers**: ⭐⭐⭐⭐ - (*By Huongphan*)
-* **Void Miner Underground**: ⭐⭐⭐⭐ - (*By Huongphan*)
+* **Biohazard Basin**: ⭐⭐⭐ - (*By [garrettgamessWW](https://www.roblox.com/users/881955736/profile)*)
+* **Evershift Relic**: ⭐ - (*By [toxinotber](https://www.roblox.com/users/1178190980/profile) & [cosm1cbrownie88](https://www.roblox.com/users/4215241952/profile)*)
+* **Junkyard**: ⭐⭐⭐ - (*By [Theoluremz](https://www.roblox.com/users/999733268/profile)*)
+* **Steampunk Sewers**: ⭐⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Void Miner Underground**: ⭐⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
 
 ## Map Difficulty Changes
 
@@ -770,7 +770,7 @@
 
 ### Miscellaneous Items
 
-* Added the Translator title for translators of Typical Games
+* **Translator** (*Title*) (*Be a translator for Typical Games*)
 
 </details>
 
@@ -809,15 +809,15 @@
 
 ## New Maps
 
-* Blossom Falls: ⭐⭐ - (*By Theoluremz*)
-* Cubicle Chaos: ⭐ - (*By M1nic200*)
-* Knit Haven: ⭐ - (*By Solar_Sxstem*)
-* Orange Coast: ⭐ - (*By Solar_Sxstem & GearPvnk*)
-* Venomous Chasm: ⭐⭐⭐⭐ - (*By KielHGT*)
+* Blossom Falls: ⭐⭐ - (*By [Theoluremz](https://www.roblox.com/users/999733268/profile)*)
+* Cubicle Chaos: ⭐ - (*By [M1nic200](https://www.roblox.com/users/169446116/profile)*)
+* Knit Haven: ⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*)
+* Orange Coast: ⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile) & [GearPvnk](https://www.roblox.com/users/1418641174/profile)*)
+* Venomous Chasm: ⭐⭐⭐⭐ - (*By [KielHGT](https://www.roblox.com/users/639186593/profile)*)
 
 ## Revamped Maps
 
-* Neonlights Highways: ⭐⭐⭐⭐⭐ - (*By Huongphan*)
+* Neonlights Highways: ⭐⭐⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
 
 </details>
 
@@ -835,9 +835,9 @@ Gears:
 * **Chick Horde**
 
 Effects:
-* **Angel of Bliss** (*by KingFireLOL97*)
-* **Bunny Daze** (*by KingFireLOL97*)
-* **Easter Aura** (*by ydcj*)
+* **Angel of Bliss** (*By [KingFireLOL97](https://www.roblox.com/users/73091824/profile)*)
+* **Bunny Daze** (*By [KingFireLOL97](https://www.roblox.com/users/73091824/profile)*)
+* **Easter Aura** (*By [ydcj](https://www.roblox.com/users/257256080/profile)*)
 * **Egg Protection**
 * **Fabergé Trio**
 
@@ -845,7 +845,7 @@ Deaths:
 * **Big Bunny**
 
 Titles:
-* **Carroted** (*by Magmosiom*)
+* **Carroted** (*By [Magmosiom](https://www.roblox.com/users/1077510331/profile)*)
 * **Resurrected**
 * **Saviour**
 
@@ -855,7 +855,7 @@ Titles:
 * **Protest Sign: Egg Hunt Nao** (*Gear*) (*9 Eggs*)
 * **Eggshot** (*Gear*) (*15 Eggs*)
 * **Egg Suit** (*Effect*) (*45 Eggs*)
-* **Moai** (*Death*) (*50 Eggs*) (*by Linkinthegamer*)
+* **Moai** (*Death*) (*50 Eggs*) (*By [Linkinthegamer](https://www.roblox.com/users/792651524/profile)*)
 * **Eggionaire** (*Title*) (*300 Eggs*)
 
 *All other items in Easter Bunny's Egg Shop are items that have released in the coin shop in previous years*
@@ -916,20 +916,20 @@ Titles:
 
 ## New Maps:
 
-* **Criss Cross**: ⭐⭐⭐ - (*By Linkinthegamer & Zeplicah*)
-* **Four Corners**: N/A - (*By TypicalType*) (*One day only*)
-* **Where are the Boundaries?**: ⭐⭐⭐ - (*By Viralz*) (*One day only*)
-* **Where is the Goal?**: ⭐⭐ - (*By Wittigs*) (*One day only*)
+* **Criss Cross**: ⭐⭐⭐ - (*By [Linkinthegamer](https://www.roblox.com/users/792651524/profile) & [Zeplicah](https://www.roblox.com/users/1667911408/profile)*)
+* **Four Corners**: N/A - (*By [TypicalType](https://www.roblox.com/users/7568292/profile)*) (*One day only*)
+* **Where are the Boundaries?**: ⭐⭐⭐ - (*By [Viralz](https://www.roblox.com/users/61118784/profile)*) (*One day only*)
+* **Where is the Goal?**: ⭐⭐ - (*By [Wittigs](https://www.roblox.com/users/707397650/profile)*) (*One day only*)
 
 The following maps have stayed after the 10th anniversary update, despite them being labelled as limited time maps:
 
-* **Break and Enter**: ⭐ - (*By X*)
-* **Colour Overdrive**: ⭐⭐⭐ - (*By Sleepy_SamT*)
-* **Exploration**: ⭐ - (*By ObbyBuilder02*)
-* **Heaven to Hell**: ⭐⭐ - (*By ObbyBuilder02*)
-* **Laser Land**: ⭐⭐⭐ - (*By TypicalType*)
-* **Natural Disasters**: ⭐⭐⭐ - (*By IlluminatedDawn & iFieryFlame*)
-* **Neon**: ⭐⭐ - (*By Joelbot2000*)
+* **Break and Enter**: ⭐ - (*By [Rovatox](https://www.roblox.com/users/4473658/profile)*)
+* **Colour Overdrive**: ⭐⭐⭐ - (*By [Sleepy_SamT](https://www.roblox.com/users/25326561/profile)*)
+* **Exploration**: ⭐ - (*By [ObbyBuilder02](https://www.roblox.com/users/63806682/profile)*)
+* **Heaven to Hell**: ⭐⭐ - (*By [ObbyBuilder02](https://www.roblox.com/users/63806682/profile)*)
+* **Laser Land**: ⭐⭐⭐ - (*By [TypicalType](https://www.roblox.com/users/7568292/profile)*)
+* **Natural Disasters**: ⭐⭐⭐ - (*By [IlluminatedDawn](https://www.roblox.com/users/38173842/profile) & [iFieryFlame](https://www.roblox.com/users/117556711/profile)*)
+* **Neon**: ⭐⭐ - (*By [Joelbot2000](https://www.roblox.com/users/17542090/profile)*)
 
 ## Removed Maps:
 
@@ -1046,16 +1046,16 @@ The following maps have stayed after the 10th anniversary update, despite them b
 
 ## New Maps
 
-* **Abyssal Adventure**: ⭐⭐⭐ - (*By Finnn_Dev, KielHGT, M1nic200, Bobino2009, ultimxte & cosm1cbrownie88*)
-* **Destructive Dungeon**: ⭐⭐⭐ - (*By Cironical*)
-* **Difficulty Chart**: ⭐⭐⭐⭐⭐ - (*By DueTheManOut*)
-* **Legendary Chess**: ⭐⭐⭐⭐ - (*By Huongphan*)
-* **Nighttime in Breadland**: ⭐⭐ - (*By Guardniko & OOFxMASTER*)
-* **The Chocolate Experience**: ⭐⭐⭐⭐⭐ - (*By AlvinFireplaysroblox*)
-* **Tick Tock Clockworks**: ⭐⭐⭐ - (*By bernesin*)
-* **Waningmoon Midnight**: ⭐⭐⭐⭐ - (*By Huongphan*)
-* **Yearning for Love**: ⭐ - (*By Solar_Sxstem & Theoluremz*)
-* **Yellowstone District**: ⭐⭐ - (*By AceySpadener2239 & SpectralTunnelz*)
+* **Abyssal Adventure**: ⭐⭐⭐ - (*By [Finnn_Dev](https://www.roblox.com/users/620083417/profile), [KielHGT](https://www.roblox.com/users/639186593/profile), [M1nic200](https://www.roblox.com/users/169446116/profile), [Bobino2009](https://www.roblox.com/users/861713529/profile), [ultimxte](https://www.roblox.com/users/89882226/profile) & [cosm1cbrownie88](https://www.roblox.com/users/4215241952/profile)*)
+* **Destructive Dungeon**: ⭐⭐⭐ - (*By [Cironical](https://www.roblox.com/users/67850118/profile)*)
+* **Difficulty Chart**: ⭐⭐⭐⭐⭐ - (*By [DueTheManOut](https://www.roblox.com/users/1406405053/profile)*)
+* **Legendary Chess**: ⭐⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Nighttime in Breadland**: ⭐⭐ - (*By [Guardniko](https://www.roblox.com/users/206374271/profile) & [OOFxMASTER](https://www.roblox.com/users/1046440175/profile)*)
+* **The Chocolate Experience**: ⭐⭐⭐⭐⭐ - (*By [AlvinFireplaysroblox](https://www.roblox.com/users/146112522/profile)*)
+* **Tick Tock Clockworks**: ⭐⭐⭐ - (*By [bernesin](https://www.roblox.com/users/4603162866/profile)*)
+* **Waningmoon Midnight**: ⭐⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Yearning for Love**: ⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile) & [Theoluremz](https://www.roblox.com/users/999733268/profile)*)
+* **Yellowstone District**: ⭐⭐ - (*By [AceySpadener2239](https://www.roblox.com/users/3692728453/profile) & [SpectralTunnelz](https://www.roblox.com/users/557158590/profile)*)
 
 (*Most maps from this [list](https://docs.google.com/document/d/1RjBFNuRJhC0vdddN5wsQ8Oh8f0i0k4Oue5l25VqMt5c/edit?usp=sharing) have returned for a limited time*)
 
@@ -1070,10 +1070,10 @@ The following maps have stayed after the 10th anniversary update, despite them b
 ### Coin Shop Items
 
 * **Binoculars** (*Gear*) (*730 Coins*) (*Permanent*)
-* **Crusher** (*Death*) (*10000 Coins*) (*by Linkinthegamer*) (*Permanent*)
+* **Crusher** (*Death*) (*10000 Coins*) (*By [Linkinthegamer](https://www.roblox.com/users/792651524/profile)*) (*Permanent*)
 
-* **Protest Sign: Crushers Are For Crushing** (*Gear*) (*500 Coins*) (*by Linkinthegamer*)
-* **Crusher Balloon** (*Gear*) (*150 Coins*) (*by Linkinthegamer*)
+* **Protest Sign: Crushers Are For Crushing** (*Gear*) (*500 Coins*) (*By [Linkinthegamer](https://www.roblox.com/users/792651524/profile)*)
+* **Crusher Balloon** (*Gear*) (*150 Coins*) (*By [Linkinthegamer](https://www.roblox.com/users/792651524/profile)*)
 * **Confetti Cannon** (*Gear*) (*1800 Coins*)
 * **2015 Fireworks** (*Gear*) (*2015 Coins*)
 * **2015 Logos** (*Effect*) (*150 Coins*)
@@ -1081,9 +1081,9 @@ The following maps have stayed after the 10th anniversary update, despite them b
 * **2023 Logos** (*Effect*) (*230 Coins*)
 * **Crusher Confetti** (*Effect*) (*500 Coins*)
 * **Partygoer** (*Title*) (*100 Coins*)
-* **Celebrator** (*Title*) (*1500 Coins*) (*by cooldudemaximus22*)
-* **Decennial** (*Title*) (*1000 Coins*) (*by cooldudemaximus22*)
-* **Timeless** (*Title*) (*1250 Coins*) (*by cooldudemaximus22*)
+* **Celebrator** (*Title*) (*1500 Coins*) (*By [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
+* **Decennial** (*Title*) (*1000 Coins*) (*By [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
+* **Timeless** (*Title*) (*1250 Coins*) (*By [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
 * **Confetti Explosion** (*Death*) (*2500 Coins*)
 
 ### Weekly Shop Items
@@ -1095,7 +1095,7 @@ The following maps have stayed after the 10th anniversary update, despite them b
 
 ### Code Items
 
-* **Crusher Cake** (*Gear*) (*by Linkinthegamer*) (*Code "10thanniversary"*)
+* **Crusher Cake** (*Gear*) (*By [Linkinthegamer](https://www.roblox.com/users/792651524/profile)*) (*Code "10thanniversary"*)
 
 ### Badge Items
 
@@ -1211,8 +1211,8 @@ The following maps have stayed after the 10th anniversary update, despite them b
 
 ## New Maps
 
-* **Frostfall in Venice**: ⭐ - (*By AlvinFireplaysroblox*)
-* **Celestial Glacier**: ⭐⭐⭐⭐ - (*By KingFireLOL97*)
+* **Frostfall in Venice**: ⭐ - (*By [AlvinFireplaysroblox](https://www.roblox.com/users/146112522/profile)*)
+* **Celestial Glacier**: ⭐⭐⭐⭐ - (*By [KingFireLOL97](https://www.roblox.com/users/73091824/profile)*)
 
 ## Map Difficulty Changes
 
@@ -1237,13 +1237,13 @@ The following maps have stayed after the 10th anniversary update, despite them b
 ### Valentine's Bundle 2025 Items
 
 * **Love Hurts Ray Gun** (*Gear*)
-* **Love Aura** (*Effect*) (*by ydcj*)
+* **Love Aura** (*Effect*) (*By [ydcj](https://www.roblox.com/users/257256080/profile)*)
 * **Lovely** (*Title*)
 * **Lovely Explosion** (*Death*)
 
 ### Code Items
 
-* **Valentine** (*Title*) (*by Linkinthegamer*) (*Code "valentines2025"*)
+* **Valentine** (*Title*) (*By [Linkinthegamer](https://www.roblox.com/users/792651524/profile)*) (*Code "valentines2025"*)
 
 </details>
 
@@ -1323,8 +1323,8 @@ The following maps have stayed after the 10th anniversary update, despite them b
 * Fixed a bug where users with a thorn vine around them from the Korblox Deathspeaker's Spell Book were not able to climb trusses properly
 * Fixed a bug where the Snowman Gun did not add any hats to the affected users
 * Fixed a bug where searching / filtering through the map choices UI while a map was selected would make it appear as if it had been unselected when it was still selected
-* Added credit to Harsh_Here for the Sonic Boom effect
-* Added credit to Martin_RbIx2 for the Festive Teddy gear
+* Added credit to [Harsh_Here](https://www.roblox.com/users/172615981/profile) for the Sonic Boom effect
+* Added credit to [Martin_RbIx2](https://www.roblox.com/users/273586245/profile) for the Festive Teddy gear
 
 </details>
 
@@ -1344,11 +1344,11 @@ The following maps have stayed after the 10th anniversary update, despite them b
 
 ## New Maps
 
-* **Aphrodite's Agony**: ⭐⭐⭐⭐⭐ - (*By Solar_Sxstem*)
-* **Chocolate Industry**: ⭐⭐⭐⭐ - (*By Huongphan*)
-* **Dangerous Facility**: ⭐⭐⭐ - (*By Huongphan*)
-* **Mystic Veil**: ⭐⭐ - (*By AlvinFireplaysroblox*)
-* **Soothing Vista**: ⭐ - (*By DueTheManOut*)
+* **Aphrodite's Agony**: ⭐⭐⭐⭐⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*)
+* **Chocolate Industry**: ⭐⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Dangerous Facility**: ⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Mystic Veil**: ⭐⭐ - (*By [AlvinFireplaysroblox](https://www.roblox.com/users/146112522/profile)*)
+* **Soothing Vista**: ⭐ - (*By [DueTheManOut](https://www.roblox.com/users/1406405053/profile)*)
 
 </details>
 
