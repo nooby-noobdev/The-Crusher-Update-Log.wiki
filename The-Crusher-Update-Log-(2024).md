@@ -169,7 +169,7 @@ Titles:
 
 <summary>New Features / Bug Fixes + Changes</summary>
 
-## New Features:
+## New Features
 * Filters for the map choosing UI (Filter by map difficulty and theme)
 
 ## Minor Bug Fixes / Changes:
