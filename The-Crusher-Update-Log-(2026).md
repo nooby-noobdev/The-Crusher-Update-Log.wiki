@@ -2,6 +2,167 @@
 
 <details>
 
+<summary>April Fools Update</summary>
+
+# April Fools Update (*April 1st, 2026*)
+
+<details>
+
+<summary>Map Changes</summary>
+
+## Revamped Maps
+
+* **Frigid Fortress: Coldheart Punishment**: ⭐⭐⭐⭐⭐⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*)
+
+## Renamed Maps
+
+* **Frigid Fortress** → **Frigid Fortress: Coldheart Punishment**
+
+_These changes to Frigid Fortress are only temporary for April fools and will be reverted after 24 hours_
+
+</details>
+
+<details>
+
+<summary>Changes</summary>
+
+## Minor Changes
+* Added a better icon for Bunny Daze
+
+</details>
+
+</details>
+
+---
+
+<details>
+
+<summary>Easter Update</summary>
+
+# Easter Update (*March 29th, 2026*)
+
+<details>
+
+<summary>New Maps / Map Changes</summary>
+
+## New Maps
+
+* **Arid Crevasse**: ⭐⭐⭐ - (*By [Crimzoen](https://www.roblox.com/users/1041676832/profile)*)
+* **Easter Woodland**: ⭐⭐ - (*By [Crimzoen](https://www.roblox.com/users/1041676832/profile)*)
+* **Heaven's Gates**: ⭐⭐⭐⭐ - (*By [Crimzoen](https://www.roblox.com/users/1041676832/profile) and [textlocked](https://www.roblox.com/users/3536001052/profile)*)
+* **Vintage Veinworks**: ⭐⭐⭐⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*)
+* **Mycological Overgrowth**: ⭐⭐⭐⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile) and [SpectralTunnelz](https://www.roblox.com/users/557158590/profile)*)
+
+## Removed Maps
+
+* **Ancropolis**: ⭐⭐⭐⭐ - (*By [dieedinside](https://www.roblox.com/users/524683478/profile) & [AlvinFireplaysroblox](https://www.roblox.com/users/146112522/profile)*)
+* **Broken Dream**: ⭐⭐⭐⭐ - (*By [dieedinside](https://www.roblox.com/users/524683478/profile)*)
+* **Climate Change**: ⭐ - (*By [fearfinley](https://www.roblox.com/users/39125649/profile)*)
+* **Downward**: ⭐⭐⭐ - (*By [Sleepy_SamT](https://www.roblox.com/users/25326561/profile)*)
+* **Get Eaten!**: ⭐⭐⭐ - (*By [ObbyBuilder02](https://www.roblox.com/users/63806682/profile)*)
+* **Giant's Shelves**: ⭐ - (*By [lexsolon1](https://www.roblox.com/users/20747619/profile)*)
+* **Heaven to Hell**: ⭐⭐ - (*By [ObbyBuilder02](https://www.roblox.com/users/63806682/profile)*)
+* **Mythical Ancientness**: ⭐⭐⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Quadrants of Tribute**: ⭐⭐⭐⭐⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*)
+* **Roblox Games**: ⭐⭐ - (*By [ObbyBuilder02](https://www.roblox.com/users/63806682/profile)*)
+* **Schooled**: ⭐⭐ - (*By [nuaci](https://www.roblox.com/users/35881498/profile) & [dieedinside](https://www.roblox.com/users/524683478/profile)*)
+* **Under Mechanics**: ⭐⭐⭐⭐ - (*By [Domarnix](https://www.roblox.com/users/299664213/profile)*)
+
+</details>
+
+<details>
+
+<summary>New Songs / Song Changes</summary>
+
+## New Songs
+
+### Countdown
+
+* **Liu, Plastik Funk, Toxic Joy ft. Bellini** - **Samba de Janeiro (Carnaval Mix)**
+
+## Returning Songs
+
+### Special
+
+* **Laminar** - **Osiris**
+
+## Removed Songs
+
+### Lobby
+
+* **John Williams** - **Raiders March**
+* **Murray Gold** - **I Am The Doctor**
+* **Terraria** - **Ocean**
+
+### Descending
+
+* **DJVI** - **Dry Out**
+* **Krewella** - **Live for the Night (Instrumental)**
+* **MUZZ** - **Get Crazy**
+* **Super Smash Bros. Brawl** - **HIS WORLD (Instrumental)**
+* **Trivecta** - **One Night Only**
+
+</details>
+
+<details>
+
+<summary>New Items</summary>
+
+## New Items
+
+### Prize Basket Items
+
+* **Eggphone** (*Gear*) (*FREE*)
+* **Tough Chicks Throwing Stars** (*Gear*) (*6 Eggs*)
+* **Pastel** (*Title*) (*12 Eggs*) (*By [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
+* **Flowers** (*Effect*) (*18 Eggs*)
+* **Sugary** (*Title*) (*24 Eggs*) (*By [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
+* **Bunny Laser** (*Gear*) (*30 Eggs*)
+
+### Easter Bunny's Egg Shop Items
+
+* **Categgpult** (*Gear*) (*18 Eggs*)
+* **Bunny** (*Title*) (*40 Eggs*) (*By [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
+
+*All other items in Easter Bunny's Egg Shop are items that released in last years Easter Bunny's Egg Shop*
+
+### Leaderboard items
+
+* **Eggy Chick** (*Gear*) (*Reach top 100 on the Eggs Collected Leaderboard by April 19th*) (*By [Vliec](https://www.roblox.com/users/21473630/profile)*)
+
+### Code Items
+
+* **Easter Basket** (*Gear*) (*Code "hoppyeaster"*) (*By [Vliec](https://www.roblox.com/users/21473630/profile)*)
+
+</details>
+
+<details>
+
+<summary>New Features / Bug Fixes + Changes</summary>
+
+## Major Changes
+* Added the Eggs Collected leaderboard. Lasts until April 19th (3 weeks)
+* Eggs now spawn in maps at set locations with different rarities
+* Easter lobby is back for a limited time
+* Daily missions temporarily award 6 eggs upon completing a mission instead of 30 coins
+* Completing 3 daily missions after obtaining every daily mission item will now temporarily award 10 eggs instead of 50 coins
+* Find all 30 eggs throughout the lobby and in maps and return them to the prize basket found in the lobby to obtain several new items and the limited time Certified Colleggtor badge
+
+## Minor Bug Fixes / Changes
+* Fixed a bug where the Banned, Big Bunny, Crusher and Moai deaths did not have the players face deleted and head become invisible due to the removal of classic faces
+* Fixed a bug where maps with a very slow crusher could go on for so long that the backup map system would refresh the map runner, leading to several issues
+* Fixed a bug where event maps would exponentially multiply in numbers every time the map runner refreshed
+* Golden egg / golden bauble / eerie pumpkin / magenta shell spawns are now 20% lower for 4 star maps in pro servers (previous spawn rate matched 5 star map spawn rates)
+* Golden egg / golden bauble / eerie pumpkin / magenta shell spawns are now 10% lower in 4 star maps in normal servers
+
+</details>
+
+</details>
+
+---
+
+<details>
+
 <summary>St. Patrick's Day Update</summary>
 
 # St. Patrick's Day Update (*March 17th, 2026*)
@@ -30,7 +191,7 @@
 
 <details>
 
-<summary>Map Changes</summary>
+<summary>New Maps / Map Changes</summary>
 
 ## New Maps
 
@@ -94,7 +255,7 @@
 * Added a new event maps system, where maps highlighted as part of an event have double the chance to be selected by random, and have a special icon and selection gradient in the map choice UI
 * Added a new event button in the map choice UI, that when clicked enters a keyword for the event that displays every map related for the event. You can also search this event keyword instead of using the button
 
-## Minor Bug Fixes / Changes:
+## Minor Bug Fixes / Changes
 * Fixed a bug where choices used from the :choice command would still use a players choice, and if a player didn't have any choices they would go into a negative choice balance
 * Viewing a removed map that used to be supported in speed rounds that you did not have a best speed time for will now say "—:——.———" instead of "N/A"
 
@@ -112,7 +273,7 @@
 
 <details>
 
-<summary>Map Changes</summary>
+<summary>New Maps / Map Changes</summary>
 
 ## New Maps
 
@@ -193,7 +354,7 @@
 * The lobby has been changed to a Valentine's Day theme during the events duration
 * Added a heart balloon popping quest with the Laser Finger Pointers gear
 
-## Minor Bug Fixes / Changes:
+## Minor Bug Fixes / Changes
 * Scaling has been improved for the description of badges in the badge UI
 * Scaling has been improved for the description of gamepasses in the shop UI
 * Fixed survivals being referenced to as "wins" in the description of the VIP gamepass
@@ -279,7 +440,7 @@
 * Christmas event removed
 * Replaced the "Survive a 3-star map" mission with "Survive a 2-star map", and replaced the "Survive two 3-star maps" mission with "Survive two 2-star maps"
 
-## Minor Bug Fixes / Changes:
+## Minor Bug Fixes / Changes
 * Changed credits for the Noob Hot Chocolate, BiggerHead Potion and OOF items from Linkinthegamer to Noob Head Studios
 * All mentions of [Linkinthegamer](https://www.roblox.com/users/792651524/profile) in game are now replaced with [Nooby_Dev](https://www.roblox.com/users/792651524/profile)
 * Fixed a bug where the bricks placed by the Trowel gear would not have collisions between each other
