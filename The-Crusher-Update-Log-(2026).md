@@ -2,6 +2,65 @@
 
 <details>
 
+<summary>May 17th Update</summary>
+
+# May 17th Update (*May 17th, 2026*)
+
+<details>
+
+<summary>Map Changes</summary>
+
+## Map Difficulty Changes
+
+* **Easter Woodland**: ⭐⭐ → ⭐⭐⭐
+* **Jungle Descent**: ⭐⭐ → ⭐⭐⭐
+* **Romantic Love**: ⭐ → ⭐⭐
+
+</details>
+
+<details>
+
+<summary>Song Changes</summary>
+
+## Removed Songs
+
+### Special
+
+* **Laminar** - **Osiris**
+
+</details>
+
+<details>
+
+<summary>New Items</summary>
+
+## New Items
+
+### Code Items
+
+* **Red Bioshifter** (*Effect*) (*Code "nexus"*) (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*)
+
+</details>
+
+<details>
+
+<summary>Bug Fixes + Changes</summary>
+
+## Major Changes
+* Easter event removed
+* Added the Marble Race Wins stat to the stats UI (stat started being tracked in the Easter update, this stat does not count wins against yourself)
+
+## Minor Bug Fixes / Changes
+* Fixed a bug where the ragdoll physics on the Coconut death were not working, and also added a slight fling for when the coconut hits the players head
+
+</details>
+
+</details>
+
+---
+
+<details>
+
 <summary>April Fools Update</summary>
 
 # April Fools Update (*April 1st, 2026*)
