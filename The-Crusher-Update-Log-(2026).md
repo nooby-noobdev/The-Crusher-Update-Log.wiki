@@ -2,6 +2,55 @@
 
 <details>
 
+<summary>June QOL Update (June 7th)</summary>
+
+# June QOL Update (*June 7th, 2026*)
+
+<details>
+
+<summary>New Maps / Map Changes</summary>
+
+## New Maps
+
+* **Judgement and Trials**: ⭐⭐⭐⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*)
+* **Neapolitan Peaks**: ⭐⭐ - (*By [Theoluremz](https://www.roblox.com/users/999733268/profile)*)
+* **Nightshard Azure**: ⭐⭐⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*)
+* **Reflective Training Course**: ⭐⭐⭐⭐⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*)
+* **Secret Garden**: ⭐ - (*By [finfuIIy](https://www.roblox.com/users/1209263181/profile)*)
+* **Six-Hole Madness**: ⭐ - (*By [Crimzoen](https://www.roblox.com/users/1041676832/profile) and [textlocked](https://www.roblox.com/users/3536001052/profile)*)
+
+## Removed Maps
+
+* **Crystal Blues**: ⭐⭐⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*)
+
+</details>
+
+<details>
+
+<summary>New Features / Bug Fixes + Changes</summary>
+
+## Major Changes
+* Reorganized the options UI into different categories for each type of setting (General, Gameplay, Miscellaneous and VIP), and options are now scrolled through rather than the UI resizing height to fit all options
+* Added 7 new options to the options UI, including Show Timer, Auto-Jump (mobile only), Hide Death Effects, Hide Effects, Hide Titles, Auto Equip Shop Purchases and Golden Name (VIP only)
+* The new Show Timer option adds a timer that shows your current time during the map, and turns red if you have exceeded your personal best time for the map and turns green when you survive and your time was quicker than your personal best. The timer will also appear while spectating if the option is turned on
+* Added a button to the bottom of the options UI to quickly open the Developer Console
+* Added sort category filters to the map stats UI search filters menu, including sorting by Difficulty, Survivals and Completion Time
+* Added lists above the Typical Crate and Premium Crate that shows every item within each crate respectively and their chances of obtainment
+* The Metal death now requires a Roblox Plus subscription to obtain it rather than a Roblox Premium Subscription, and the subscription icon for it in the shop has been updated
+* Expired code "nexus" for the Red Bioshifter effect
+
+## Minor Bug Fixes / Changes
+* Music Vol. option renamed to Music Volume and Player Vis. option renamed to Player Visibility
+* Fixed a bug where obtaining the Nametag title when purchasing VIP would show "." in place of the Nametag title in the item obtainment UI
+
+</details>
+
+</details>
+
+---
+
+<details>
+
 <summary>May 17th Update</summary>
 
 # May 17th Update (*May 17th, 2026*)
