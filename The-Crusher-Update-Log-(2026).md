@@ -2,7 +2,44 @@
 
 <details>
 
-<summary>June QOL Update (June 7th)</summary>
+<summary>Canada Day Update</summary>
+
+# Canada Day Update (*July 1st, 2026*)
+
+<details>
+
+<summary>New Items</summary>
+
+## New Items
+
+### Code Items
+
+* **Maple Leaves** (*Effect*) (*Code "maplesyrup"*) (*Active for 24 hours*)
+
+</details>
+
+<details>
+
+<summary>New Features / Bug Fixes + Changes</summary>
+
+## Major Changes
+* Added 2 new stats to the stats UI including Normal Survivals and Pro Survivals which show the total amount of survivals obtained in both of these server types
+* Fixed a bug where sometimes the cost of the Starter Pack, Second Effect and Double Coins passes would add to your total Robux Spent each time you joined the game depending on which passes you owned
+
+## Minor Bug Fixes / Changes
+* Renamed Normal Maps, 1 Star Maps, 2 Star Maps, 3 Star Maps, 4 Star Maps, 5 Star Maps, N/A Maps, Pro Maps, 1 Star Maps (Pro), 2 Star Maps (Pro), 3 Star Maps (Pro), 4 Star Maps (Pro), 5 Star Maps (Pro), N/A Maps (Pro) to: Normal Maps Survived, 1 Star Maps Survived, 2 Star Maps Survived, 3 Star Maps Survived, 4 Star Maps Survived, 5 Star Maps Survived, N/A Maps Survived, Pro Maps Survived, 1 Star Maps Survived (Pro), 2 Star Maps Survived (Pro), 3 Star Maps Survived (Pro), 4 Star Maps Survived (Pro), 5 Star Maps Survived (Pro), N/A Maps Survived (Pro) respectively
+* The Shuffle death no longer contributes to the Items Owned, Deaths Owned and Untradable Items Owned stats
+* Fixed a bug where hovering over the music volume slider in the settings UI did not show the song name on certain devices depending on the screen size
+
+</details>
+
+</details>
+
+---
+
+<details>
+
+<summary>June QOL Update</summary>
 
 # June QOL Update (*June 7th, 2026*)
 
