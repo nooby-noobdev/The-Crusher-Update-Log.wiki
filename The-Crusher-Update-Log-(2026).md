@@ -2,6 +2,139 @@
 
 <details>
 
+<summary>Summer Update</summary>
+
+# Summer Update (*July 19th, 2026*)
+
+<details>
+
+<summary>New Maps / Map Changes</summary>
+
+## New Maps
+
+* **5K Studs Spelunking**: ⭐⭐⭐⭐⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*)
+* **Cinematic Theatre**: ⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile) and [KingFireLOL97](https://www.roblox.com/users/73091824/profile)*)
+* **Damaged Sewers**: ⭐⭐ - (*By [bielroblox34](https://www.roblox.com/users/670020427/profile)*)
+* **Doomsday Carnival**: ⭐⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile) & [oChr_x](https://www.roblox.com/users/85110856/profile)*)
+* **Isle of Vanta**: ⭐⭐⭐⭐ - (*By [aIcaydes](https://www.roblox.com/users/411681035/profile) & [DueTheManOut](https://www.roblox.com/users/1406405053/profile)*)
+* **Lost and Forgotten**: ⭐⭐⭐⭐ - (*By [DueTheManOut](https://www.roblox.com/users/1406405053/profile)*)
+
+## Removed Maps
+
+* **Nightfall Darkness**: ⭐⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+
+## Map Difficulty Changes
+
+* **Judgement and Trials**: ⭐⭐⭐⭐ → ⭐⭐⭐⭐⭐
+
+</details>
+
+<details>
+
+<summary>New Songs</summary>
+
+## New Songs
+
+### Lobby
+
+* **Anna Yvette & Laura Brehm** - **Summer Never Ends**
+* **Hyper Potions** - **Surf**
+* **Mike Williams & Philip Strand** - **All My Life (In My Heart)**
+* **Nicky Romero, Öwnboss & Oaks** - **Love You for the Summer**
+
+### Countdown
+
+* **Noisestorm** - **Crab Rave**
+* **Waterflame** - **Panic Beach**
+
+### Descending
+
+* **Juggernaut.** - **Summer**
+* **Nitro Fun** - **Cheat Codes**
+* **Tony Romera** - **Heat Wave**
+
+</details>
+
+<details>
+
+<summary>New Items</summary>
+
+### Summer Shell Shop Items
+
+* **Protest Sign: Save the Whales** (*Gear*) (*5 Shells*)
+* **Life Preservers** (*Effect*) (*10 Shells*)
+* **Surfer** (*Title*) (*15 Shells*) (*By [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
+* **Summertime Water Balloon** (*Gear*) (*30 Shells*)
+* **Yellow Paintball Gun** (*Gear*) (*35 Shells*)
+* **Melty** (*Title*) (*45 Shells*) (*By [cooldudemaximus22](https://www.roblox.com/users/1887298132/profile)*)
+* **Balefire** (*Effect*) (*50 Shells*)
+* **Anchor Cannon** (*Gear*) (*55 Shells*)
+* **Tempest** (*Effect*) (*65 Shells*)
+* **CocoWHAAA?** (*Gear*) (*75 Shells*)
+* **Scorched** (*Title*) (*90 Shells*)
+* **Sweat It Out** (*Effect*) (*100 Shells*)
+* **Portable Beach** (*Gear*) (*120 Shells*)
+* **Tsunami** (*Death*) (*145 Shells*) (*By [Nooby_Dev](https://www.roblox.com/users/792651524/profile)*)
+* **Poseidon's Quake Trident** (*Gear*) (*200 Shells*)
+
+### Coin Shop Items
+
+*The following items from last years Summer Shell Shop have become limited time coin shop items*
+
+* **Beach Ball** (*Gear*) (*50 Coins*)
+* **Volleyballs** (*Effect*) (*100 Coins*)
+* **Bitey** (*Title*) (*150 Coins*)
+* **Pool Noodle** (*Gear*) (*300 Coins*)
+* **Starfish** (*Gear*) (*350 Coins*)
+* **Sharkbait** (*Title*) (*450 Coins*)
+* **Hot Headed** (*Effect*) (*500 Coins*) (*By [Harsh_Here](https://www.roblox.com/users/172615981/profile)*)
+* **Shark Launcher** (*Gear*) (*550 Coins*)
+* **Yellow Ringed** (*Effect*) (*500 Coins*) (*By [Ciraey](https://www.roblox.com/users/780185167/profile)*)
+* **Crab Horde** (*Gear*) (*750 Coins*)
+* **Athlete** (*Title*) (*900 Coins*)
+* **Burning Flames** (*Effect*) (*1000 Coins*) (*By [Maxocado_Avocado](https://www.roblox.com/users/112784690/profile)*)
+* **Squid Launcher** (*Gear*) (*1200 Coins*)
+* **Shark Attack** (*Death*) (*1450 Coins*)
+* **The Fiery Sun** (*Gear*) (*2000 Coins*)
+
+*All other items in the Summer Shell Shop are items that released in last years Summer Shell Shop that did not become coin shop items*
+
+### Leaderboard items
+
+* **Mister Nibbles** (*Gear*) (*Reach top 100 on the Shells Collected Leaderboard by August 9th*) (*By [Vliec](https://www.roblox.com/users/21473630/profile)*)
+
+### Code Items
+
+* **Orange Sunrise** (*Effect*) (*Code "sunnycitrus"*) (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*)
+
+</details>
+
+<details>
+
+<summary>New Features / Bug Fixes + Changes</summary>
+
+## Major Changes
+* Added the Shells Collected leaderboard. Lasts until August 9th (3 weeks)
+* Shells now spawn in maps at set locations with different rarities
+* The lobby now has sunset themed lighting in the lobby and some aspects of it appear in maps where applicable
+* The stroke on the Sunburnt title is now 20% thinner, and the Tropical title has received a visual overhaul
+* Added the Event Lighting option to the options UI, which allows toggling of the special lighting used for the current event. This option will be hidden when events are not running or during events without special lighting
+* All gamepass and badge icons have been remade by Gozux
+* Daily missions temporarily award 6 shells upon completing a mission instead of 30 coins
+* Completing 3 daily missions after obtaining every daily mission item will now temporarily award 10 shells instead of 50 coins
+* All event music will have 10x higher chances of playing compared to regular music
+
+## Minor Bug Fixes / Changes
+* The collectable shells in maps now play a tropical sound rather than a festive sound when collected
+
+</details>
+
+</details>
+
+---
+
+<details>
+
 <summary>Canada Day Update</summary>
 
 # Canada Day Update (*July 1st, 2026*)
