@@ -38,9 +38,7 @@
 ### Lobby
 
 * **Anna Yvette & Laura Brehm** - **Summer Never Ends**
-* **Hyper Potions** - **Surf**
 * **Mike Williams & Philip Strand** - **All My Life (In My Heart)**
-* **Nicky Romero, Öwnboss & Oaks** - **Love You for the Summer**
 
 ### Countdown
 
