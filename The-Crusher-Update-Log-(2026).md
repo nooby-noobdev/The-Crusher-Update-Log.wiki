@@ -87,7 +87,7 @@
 * **Sharkbait** (*Title*) (*450 Coins*)
 * **Hot Headed** (*Effect*) (*500 Coins*) (*By [Harsh_Here](https://www.roblox.com/users/172615981/profile)*)
 * **Shark Launcher** (*Gear*) (*550 Coins*)
-* **Yellow Ringed** (*Effect*) (*500 Coins*) (*By [Ciraey](https://www.roblox.com/users/780185167/profile)*)
+* **Yellow Ringed** (*Effect*) (*650 Coins*) (*By [Ciraey](https://www.roblox.com/users/780185167/profile)*)
 * **Crab Horde** (*Gear*) (*750 Coins*)
 * **Athlete** (*Title*) (*900 Coins*)
 * **Burning Flames** (*Effect*) (*1000 Coins*) (*By [Maxocado_Avocado](https://www.roblox.com/users/112784690/profile)*)
