@@ -2,6 +2,87 @@
 
 <details>
 
+<summary>August 22nd Update</summary>
+
+# August 22nd Update (*August 22nd, 2026*)
+
+<details>
+
+<summary>New Maps / Map Changes</summary>
+
+## New Maps
+
+* **Ivory Ankh Sanctum**: ⭐⭐⭐⭐⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*)
+* **Spire Building**: ⭐⭐ - (*By [DueTheManOut](https://www.roblox.com/users/1406405053/profile)*)
+* **Xenolithic Outback**: ⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*)
+
+</details>
+
+<details>
+
+<summary>Song Changes</summary>
+
+## Removed Songs
+
+### Lobby
+
+* **Anna Yvette & Laura Brehm** - **Summer Never Ends**
+
+### Countdown
+
+* **Noisestorm** - **Crab Rave**
+* **Waterflame** - **Panic Beach**
+
+### Descending
+
+* **Juggernaut.** - **Summer**
+* **Tony Romera** - **Heat Wave**
+
+</details>
+
+<details>
+
+<summary>New Items</summary>
+
+## New Items
+
+### Code Items
+
+* **Polish** (*Title*) (*Code "lato"*) (*Active for 10 days*)
+
+</details>
+
+<details>
+
+<summary>New Features / Bug Fixes + Changes</summary>
+
+## Major Changes
+* Removed Summer event
+* Added the death shuffle menu
+* Rescripted every animated title
+* Title animations now play on any UI they are displayed on
+* Added every missing material to the lobby spheres and set it to automatically add new ones if Roblox adds any in the future
+
+## Minor Bug Fixes / Changes
+* Added a sound effect and removed the custom gear cursor for the Ultimate Summer Soaker
+* Fixed a bug where speed round survival times would not save for maps where you deleted a previous speed time
+* Removed credit for Nooby_Dev on the Crusher Balloon, Crusher Briefcase, Crusher Cake, Crusher Pom-Poms, and Protest Sign: Crushers Are For Crushing
+* Fixed some lag and network related issues with the Yellow Paintball Gun
+* Increased the range of Mister Nibbles' hits by 0.5 studs
+* Trapdoor and Springboard deaths now recognizes the floor pattern slightly better
+* Fixed a bug where the Epicsauce gear could only be used once until you respawned or rejoined
+* Fixed a bug where having a code death equipped when redeeming its code would not show the Add to Shuffle button
+* Fixed the white border on the Shuffle death having an 8% larger corner radii than the item background
+* Made all item corner radii 13% smaller to make the items more square in the shop and stuff UI
+
+</details>
+
+</details>
+
+---
+
+<details>
+
 <summary>Summer Update</summary>
 
 # Summer Update (*July 19th, 2026*)
