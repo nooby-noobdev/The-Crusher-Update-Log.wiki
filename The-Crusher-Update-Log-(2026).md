@@ -2,6 +2,171 @@
 
 <details>
 
+<summary>Halloween Update</summary>
+
+# Halloween Update (*October 10th, 2026*)
+
+<details>
+
+<summary>New Maps / Map Changes</summary>
+
+## New Maps
+
+* **Birthday Party**: ⭐⭐ - (*By Huongphan*)
+* **Clear Serenity**: ⭐⭐ - (*By bielroblox34*)
+* **Coloured Crystals**: ⭐⭐⭐⭐ - (*By Huongphan*)
+* **Corrupted Signal**: ⭐⭐⭐ - (*By bielroblox34*)
+* **Demolished Apartment**: ⭐⭐⭐ - (*By Solar_Sxstem and vowtth*)
+* **Drainpipe Deluge**: ⭐⭐ - (*By Crimzoen*)
+* **Fairydust Dynasty**: ⭐⭐⭐ - (*By got_guested*)
+* **Grand Luxuria**: ⭐⭐⭐ - (*By bielroblox34*)
+* **Glacial Cavern**: ⭐⭐ - (*By Crimzoen*)
+* **Harrowing Highlands**: ⭐⭐⭐⭐⭐ - (*By Crimzoen*)
+* **Irradiating Forge**: ⭐⭐⭐⭐⭐ - (*By Solar_Sxstem*)
+* **Let's Go Colouring!**: ⭐⭐ - (*By Huongphan*)
+* **Liminal Perception**: ⭐ - (*By Solar_Sxstem*)
+* **Luminescent Verge**: ⭐ - (*By Crimzoen and textlocked*)
+* **Mayonaka Festival**: ⭐⭐⭐⭐ - (*By Crimzoen*)
+* **Mushroosia Everglades**: ⭐⭐⭐ - (*By Crimzoen*)
+* **Obscured Cemetery**: ⭐ - (*By bielroblox34*)
+* **Pensive Playscapes Revamp**: ⭐ - (*By Solar_Sxstem*)*
+* **Sadly Stories**: ⭐ - (*By Huongphan*)
+* **Stained Mirrors**: ⭐⭐ - (*By bielroblox34*)
+* **Subsurface Savannah**: ⭐⭐⭐ - (*By Crimzoen*)
+* **Sundown Sanctuary**: ⭐ - (*By finfuIIy*)
+* **Sunset Cliffs**: ⭐⭐⭐⭐  - (*By aIcaydes*)
+* **Sunshine II**: ⭐ - (*By Crolie and zaraycle*)
+* **Teapot Factory**: ⭐⭐ - (*By OOFxMASTER and Jerrofreed*)
+* **The Pit**: ⭐⭐⭐⭐ - (*By Dzrol*)
+
+## Returning Maps
+
+* **Network Hologram**: ⭐⭐⭐⭐⭐ - (*By Huongphan*)
+* **Quadrants of Tribute**: ⭐⭐⭐⭐⭐ - (*By Solar_Sxstem*)
+
+## Map Difficulty Changes
+
+* **Angstrom**: ⭐⭐⭐⭐⭐ → ⭐⭐⭐⭐
+* **Fractured Downtown**: ⭐⭐⭐⭐⭐ → ⭐⭐⭐⭐
+* **Lab Technology**: ⭐⭐⭐⭐⭐ → ⭐⭐⭐⭐
+* **Mineshaft Madness**: ⭐⭐⭐⭐⭐ → ⭐⭐⭐⭐
+* **Nebula Galaxy**: ⭐⭐⭐⭐⭐ → ⭐⭐⭐⭐
+
+_Wall jumps, jump orbs, and jump pads have officially arrived to The Crusher! Test your skills on these all new mechanics in our newer maps. HUGE shoutout to @Ciro for programming these new mechanics!_
+
+</details>
+
+<details>
+
+<summary>New Songs</summary>
+
+## New Songs
+
+### Lobby
+
+* **axcle** - **Unity (Cover)**
+* **Dex Arson** - **Beast Mode**
+* **Just A Gent** - **Waveless**
+
+### Countdown
+
+* **Lensko** - **Let's Go!**
+* **Slushii** - **All I Need**
+
+### Descending
+
+* **Chipzel** - **Spectra**
+* **cYsmix** - **Manic**
+* **Danimal Cannon & Zef** - **Legacy**
+* **Dex Arson** - **Machina**
+* **FantomenK & meganeko** - **Crystal Tokyo**
+* **MDK & Sterrezo** - **Lightspeed**
+* **Shirobon** - **FOX**
+* **Submatik** - **Firefly**
+* **Trip40** - **Clash**
+* **Virtual Riot** - **Idols**
+
+</details>
+
+<details>
+
+<summary>New Items</summary>
+
+### Strange Witch's Spooky Shop Items
+
+* **Confusion's Cauldron** (*Gear*) (*2 Pumpkins*)
+* **Protest Sign: Save The Zombies** (*Gear*) (*5 Pumpkins*)
+* **Pumpkin Lollipops** (*Effect*) (*6 Pumpkins*)
+* **Giant Skeleton Arm** (*Gear*) (*9 Pumpkins*)
+* **Eerie** (*Title*) (*10 Pumpkins*)
+* **Toffee Apples** (*Effect*) (*12 Pumpkins*)
+* **Spider Horde** (*Gear*) (*15 Pumpkins*)
+* **Skelefriend** (*Gear*) (*18 Pumpkins*)
+* **Tombstones** (*Effect*) (*20 Pumpkins*)
+* **Bat Ring** (*Effect*) (*21 Pumpkins*)
+* **Wraith** (*Title*) (*24 Pumpkins*)
+* **Sweetburst** (*Effect*) (*60 Pumpkins*) (*by [Vliec](https://www.roblox.com/users/21473630/profile)*)
+
+### Coin Shop Items
+
+*The following items from last years Strange Witch's Spooky Shop have become limited time coin shop items*
+* **Misfortune Cookie** (*Gear*) (*13 Coins*)
+* **Pumpkin Bucket** (*Gear*) (*50 Coins*)
+* **Ghost Bag** (*Gear*) (*120 Coins*)
+* **Skeleton Foam Finger** (*Gear*) (*150 Coins*)
+* **Haunted Pizza** (*Gear*) (*200 Coins*)
+* **Candy** (*Effect*) (*250 Coins*)
+* **Spooky** (*Title*) (*280 Coins*)
+* **Wilted Leaves** (*Effect*) (*320 Coins*)
+* **Zombie Protest Sign** (*Gear*) (*360 Coins*)
+* **Scary** (*Title*) (*380 Coins*)
+* **Cursed Mummy Friend** (*Gear*) (*390 Coins*)
+* **Monster Friend** (*Gear*) (*440 Coins*)
+* **Crow Feathers** (*Effect*) (*480 Coins*)
+* **Halloween Sparkler** (*Gear*) (*480 Coins*)
+* **Ghostly** (*Title*) (*510 Coins*)
+* **A Very Special Monster** (*Gear*) (*670 Coins*)
+* **Tricky** (*Title*) (*700 Coins*)
+* **Smoke** (*Effect*) (*750 Coins*)
+* **Curse** (*Death*) (*800 Coins*)
+* **Zombie** (*Title*) (*1200 Coins*)
+* **Jack O' Trio** (*Effect*) (*1800 Coins*)
+* **Ghost Ring** (*Effect*) (*2000 Coins*)
+
+*All other items in the Strange Witch's Spooky Shop are items that released in last years Strange Witch's Spooky Shop that did not become coin shop items*
+
+### Leaderboard items
+
+* **Pumpkin Puppy** (*Gear*) (*Reach top 100 on the Pumpkins Collected Leaderboard by October 31st*) (*by [Vliec](https://www.roblox.com/users/21473630/profile)*)
+
+### Code Items
+
+* **Spooky Guitar** (*Gear*) (*Code "scarytunes"*)
+
+</details>
+
+<details>
+
+<summary>New Features / Bug Fixes + Changes</summary>
+
+## Major Changes
+* Added the Pumpkins Collected leaderboard. Lasts until October 31st (3 weeks)
+* Pumpkins now spawn in maps at set locations with different rarities
+* The lobby now has spooky night time themed lighting in the lobby and some aspects of it appear in maps where applicable. The Event Lighting setting has returned and can be used to disable this
+* Daily missions temporarily award 6 pumpkins upon completing a mission instead of 30 coins
+* Completing 3 daily missions after obtaining every daily mission item will now temporarily award 10 pumpkins instead of 50 coins
+
+## Minor Bug Fixes / Changes
+* Removed the custom gear cursor and/or lowered MaxRollOffDistance for all sound effects for the following gears: 2015 Fireworks, 8-Bit Crossbow, Anchor Cannon, Bat Cat, Bunny Laser, Candy Cane, Categgpult, Crusher Cake, Crusher Drink Cup, Epicsauce, Green Hyperlaser Gun, Halloween Ray Gun, Man Face Drink Cup, Melting Snowman Buddy, Portable Beach, Poseidon's Quake Trident, Pot Of Gold, Present Launcher, Protest Sign: Save the Whales and Tough Chicks Throwing Stars
+
+</details>
+
+</details>
+
+---
+
+<details>
+
 <summary>August 22nd Update</summary>
 
 # August 22nd Update (*August 22nd, 2026*)
