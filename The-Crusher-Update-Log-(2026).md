@@ -12,37 +12,37 @@
 
 ## New Maps
 
-* **Birthday Party**: ⭐⭐ - (*By Huongphan*)
-* **Clear Serenity**: ⭐⭐ - (*By bielroblox34*)
-* **Coloured Crystals**: ⭐⭐⭐⭐ - (*By Huongphan*)
-* **Corrupted Signal**: ⭐⭐⭐ - (*By bielroblox34*)
-* **Demolished Apartment**: ⭐⭐⭐ - (*By Solar_Sxstem and vowtth*)
-* **Drainpipe Deluge**: ⭐⭐ - (*By Crimzoen*)
-* **Fairydust Dynasty**: ⭐⭐⭐ - (*By got_guested*)
-* **Grand Luxuria**: ⭐⭐⭐ - (*By bielroblox34*)
-* **Glacial Cavern**: ⭐⭐ - (*By Crimzoen*)
-* **Harrowing Highlands**: ⭐⭐⭐⭐⭐ - (*By Crimzoen*)
-* **Irradiating Forge**: ⭐⭐⭐⭐⭐ - (*By Solar_Sxstem*)
-* **Let's Go Colouring!**: ⭐⭐ - (*By Huongphan*)
-* **Liminal Perception**: ⭐ - (*By Solar_Sxstem*)
-* **Luminescent Verge**: ⭐ - (*By Crimzoen and textlocked*)
-* **Mayonaka Festival**: ⭐⭐⭐⭐ - (*By Crimzoen*)
-* **Mushroosia Everglades**: ⭐⭐⭐ - (*By Crimzoen*)
-* **Obscured Cemetery**: ⭐ - (*By bielroblox34*)
-* **Pensive Playscapes Revamp**: ⭐ - (*By Solar_Sxstem*)*
-* **Sadly Stories**: ⭐ - (*By Huongphan*)
-* **Stained Mirrors**: ⭐⭐ - (*By bielroblox34*)
-* **Subsurface Savannah**: ⭐⭐⭐ - (*By Crimzoen*)
-* **Sundown Sanctuary**: ⭐ - (*By finfuIIy*)
-* **Sunset Cliffs**: ⭐⭐⭐⭐  - (*By aIcaydes*)
-* **Sunshine II**: ⭐ - (*By Crolie and zaraycle*)
-* **Teapot Factory**: ⭐⭐ - (*By OOFxMASTER and Jerrofreed*)
-* **The Pit**: ⭐⭐⭐⭐ - (*By Dzrol*)
+* **Birthday Party**: ⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Clear Serenity**: ⭐⭐ - (*By [bielroblox34](https://www.roblox.com/users/670020427/profile)*)
+* **Coloured Crystals**: ⭐⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Corrupted Signal**: ⭐⭐⭐ - (*By [bielroblox34](https://www.roblox.com/users/670020427/profile)*)
+* **Demolished Apartment**: ⭐⭐⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile) and [vowtth](https://www.roblox.com/users/2505822414/profile)*)
+* **Drainpipe Deluge**: ⭐⭐ - (*By [Crimzoen](https://www.roblox.com/users/1041676832/profile)*)
+* **Fairydust Dynasty**: ⭐⭐⭐ - (*By [got_guested](https://www.roblox.com/users/4497854147/profile)*)
+* **Grand Luxuria**: ⭐⭐⭐ - (*By [bielroblox34](https://www.roblox.com/users/670020427/profile)*)
+* **Glacial Cavern**: ⭐⭐ - (*By [Crimzoen](https://www.roblox.com/users/1041676832/profile)*)
+* **Harrowing Highlands**: ⭐⭐⭐⭐⭐ - (*By [Crimzoen](https://www.roblox.com/users/1041676832/profile)*)
+* **Irradiating Forge**: ⭐⭐⭐⭐⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*)
+* **Let's Go Colouring!**: ⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Liminal Perception**: ⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*)
+* **Luminescent Verge**: ⭐ - (*By [Crimzoen](https://www.roblox.com/users/1041676832/profile) and [textlocked](https://www.roblox.com/users/3536001052/profile)*)
+* **Mayonaka Festival**: ⭐⭐⭐⭐ - (*By [Crimzoen](https://www.roblox.com/users/1041676832/profile)*)
+* **Mushroosia Everglades**: ⭐⭐⭐ - (*By [Crimzoen](https://www.roblox.com/users/1041676832/profile)*)
+* **Obscured Cemetery**: ⭐ - (*By [bielroblox34](https://www.roblox.com/users/670020427/profile)*)
+* **Pensive Playscapes Revamp**: ⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*)*
+* **Sadly Stories**: ⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Stained Mirrors**: ⭐⭐ - (*By [bielroblox34](https://www.roblox.com/users/670020427/profile)*)
+* **Subsurface Savannah**: ⭐⭐⭐ - (*By [Crimzoen](https://www.roblox.com/users/1041676832/profile)*)
+* **Sundown Sanctuary**: ⭐ - (*By [finfuIIy](https://www.roblox.com/users/1209263181/profile)*)
+* **Sunset Cliffs**: ⭐⭐⭐⭐  - (*By [aIcaydes](https://www.roblox.com/users/411681035/profile)*)
+* **Sunshine II**: ⭐ - (*By [Crolie](https://www.roblox.com/users/73768093/profile) and [zaraycle](https://www.roblox.com/users/1077148206/profile)*)
+* **Teapot Factory**: ⭐⭐ - (*By [OOFxMASTER](https://www.roblox.com/users/1046440175/profile) and [Jerrofreed](https://www.roblox.com/users/458257091/profile)*)
+* **The Pit**: ⭐⭐⭐⭐ - (*By [Dzrol](https://www.roblox.com/users/1281444657/profile)*)
 
 ## Returning Maps
 
-* **Network Hologram**: ⭐⭐⭐⭐⭐ - (*By Huongphan*)
-* **Quadrants of Tribute**: ⭐⭐⭐⭐⭐ - (*By Solar_Sxstem*)
+* **Network Hologram**: ⭐⭐⭐⭐⭐ - (*By [Huongphan](https://www.roblox.com/users/193087547/profile)*)
+* **Quadrants of Tribute**: ⭐⭐⭐⭐⭐ - (*By [Solar_Sxstem](https://www.roblox.com/users/1382858376/profile)*)
 
 ## Map Difficulty Changes
 
@@ -52,7 +52,7 @@
 * **Mineshaft Madness**: ⭐⭐⭐⭐⭐ → ⭐⭐⭐⭐
 * **Nebula Galaxy**: ⭐⭐⭐⭐⭐ → ⭐⭐⭐⭐
 
-_Wall jumps, jump orbs, and jump pads have officially arrived to The Crusher! Test your skills on these all new mechanics in our newer maps. HUGE shoutout to @Ciro for programming these new mechanics!_
+_Wall jumps, jump orbs, and jump pads have officially arrived to The Crusher! Test your skills on these all new mechanics in our newer maps. HUGE shoutout to [Cironical](https://www.roblox.com/users/67850118/profile) for programming these new mechanics!_
 
 </details>
 
@@ -81,6 +81,7 @@ _Wall jumps, jump orbs, and jump pads have officially arrived to The Crusher! Te
 * **Dex Arson** - **Machina**
 * **FantomenK & meganeko** - **Crystal Tokyo**
 * **MDK & Sterrezo** - **Lightspeed**
+* **meganeko** - **nano love**
 * **Shirobon** - **FOX**
 * **Submatik** - **Firefly**
 * **Trip40** - **Clash**
