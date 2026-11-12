@@ -2,6 +2,75 @@
 
 <details>
 
+<summary>November 9th Update</summary>
+
+# November 9th Update (*November 9th, 2026*)
+
+<details>
+
+<summary>New Songs</summary>
+
+## New Songs
+
+### Lobby
+
+* **Anna Yvette & Laura Brehm** - **Summer Never Ends**
+* **Creo** - **Epilogue**
+* **Creo** - **Flow**
+* **Creo** - **Nautilus**
+* **Creo** - **Sphere**
+* **cYsmix** - **Phone Me First**
+* **Kamex** - **Rude Buster Remix**
+* **Los Catarsis** - **Rosas De Roca Herida**
+* **meganeko** - **Slime Boy Color**
+* **Roy Glover** - **M.U.L.E. (Bitblaster Remix) (In-Game Version)**
+
+### Countdown
+
+* **Bee Hunter** - **Apoplexy**
+* **cYsmix** - **Classic Pursuit**
+* **cYsmix** - **Moonlight Sonata**
+* **FLWR** - **Trust Me**
+* **Noisestorm** - **Crab Rave**
+* **OcularNebula** - **Stay Inside Me**
+
+### Descending
+
+* **Apex** - **String Theory**
+* **Camellia** - **Quaoar**
+* **Cardi** - **Lycanthropy**
+* **cYsmix** - **Eden**
+* **dj-Nate** - **Thermodynamix**
+* **Juggernaut.** - **Summer**
+* **meganeko** - **Milkshake**
+* **meganeko** - **Robot Language**
+* **NightHawk22** - **Isolation**
+* **Rivals of Aether OST** - **Lunar Ascension EX (Tower of Heaven)**
+* **TAK** - **PAE-KI (meganeko Remix)**
+* **Tristam** - **Till It's Over**
+* **Waterflame** - **Striker**
+
+</details>
+
+<details>
+
+<summary>New Features / Bug Fixes + Changes</summary>
+
+## Major Changes
+* Removed Summer event
+* Fixed a bug where sometimes completing a trade would result in the trade UI being stuck on both players screens and then also not saving the trade in some user's trade history
+
+## Minor Bug Fixes / Changes
+* Fixed a bug where the status bar would not say "The next round will be a speed round; the map will be chosen in x seconds" when a speed round was going to be chosen next
+
+</details>
+
+</details>
+
+---
+
+<details>
+
 <summary>Halloween Update</summary>
 
 # Halloween Update (*October 10th, 2026*)
